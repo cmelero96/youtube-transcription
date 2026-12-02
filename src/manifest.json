@@ -4,9 +4,14 @@
   "description": "__MSG_extDescription__",
   "version": "1.0.0",
   "default_locale": "en",
-  "permissions": ["scripting", "storage"],
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
   "host_permissions": [
-    "https://www.youtube.com/*",
+    "https://www.youtube.com/*"
+  ],
+  "optional_host_permissions": [
     "https://chatgpt.com/*",
     "https://claude.ai/*",
     "https://gemini.google.com/*",
@@ -34,21 +39,17 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/*"],
-      "js": ["icons.js", "ai-sites.js", "content.js"],
-      "css": ["content.css"],
-      "run_at": "document_idle"
-    },
-    {
       "matches": [
-        "https://chatgpt.com/*",
-        "https://claude.ai/*",
-        "https://gemini.google.com/*",
-        "https://grok.com/*",
-        "https://www.perplexity.ai/*"
+        "https://www.youtube.com/*"
       ],
-      "js": ["ai-sites.js", "ai-content.js"],
-      "css": ["ai-content.css"],
+      "js": [
+        "icons.js",
+        "ai-sites.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
       "run_at": "document_idle"
     }
   ]

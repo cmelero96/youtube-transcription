@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Prijavite se, da priložite prepis. Priložen bo, ko se prijavite v tem zavihku."
+  },
+  "permTitle": {
+    "message": "Ali želite dovoliti dostop do storitve $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Za prilaganje prepisa v $SITE$ razširitev potrebuje dovoljenje za dostop do tega spletnega mesta. Uporablja ga le za prilaganje prepisa in vnos poziva v klepet, ki ga odprete. Ne bere vaših klepetov, ničesar ne pošilja sama in ne zbira ali shranjuje vaših podatkov.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Dovoli"
+  },
+  "permCancel": {
+    "message": "Ne zdaj"
+  },
+  "permDenied": {
+    "message": "Ni težav. Brez tega dovoljenja razširitev ne more priložiti prepisa v $SITE$. Prepis lahko še vedno kopirate ali izvozite kot datoteko .txt. Če želite dovoljenje dati pozneje, znova izberite $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Zapri"
   }
 }

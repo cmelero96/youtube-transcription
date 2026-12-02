@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Jelentkezz be az átirat csatolásához. A bejelentkezés után ezen a lapon csatoljuk."
+  },
+  "permTitle": {
+    "message": "Engedélyezed a hozzáférést ehhez: $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Ahhoz, hogy az átiratot csatolja itt: $SITE$, a bővítménynek engedélyre van szüksége a webhely eléréséhez. Csak az átirat csatolására és a kérés beírására használja abban a csevegésben, amelyet megnyitsz. Nem olvassa a csevegéseidet, magától semmit sem küld el, és semmilyen adatodat nem gyűjti vagy tárolja.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Engedélyezés"
+  },
+  "permCancel": {
+    "message": "Most nem"
+  },
+  "permDenied": {
+    "message": "Semmi gond. Engedély nélkül a bővítmény nem tudja csatolni az átiratot itt: $SITE$. Az átiratot továbbra is másolhatod vagy exportálhatod .txt fájlként. Ha később szeretnéd megadni az engedélyt, válaszd újra ezt: $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Bezárás"
   }
 }

@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Transkriptsiooni lisamiseks logige sisse. See lisatakse pärast sellel vahelehel sisselogimist."
+  },
+  "permTitle": {
+    "message": "Kas lubada juurdepääs teenusele $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Transkriptsiooni lisamiseks teenuses $SITE$ vajab laiendus luba sellele saidile juurde pääseda. Ta kasutab seda ainult transkriptsiooni lisamiseks ja päringu kirjutamiseks teie avatud vestlusesse. Ta ei loe teie vestlusi, ei saada ise midagi ega kogu ega salvesta teie andmeid.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Luba"
+  },
+  "permCancel": {
+    "message": "Mitte praegu"
+  },
+  "permDenied": {
+    "message": "Pole probleemi. Ilma selle loata ei saa laiendus transkriptsiooni teenuses $SITE$ lisada. Saate transkriptsiooni endiselt kopeerida või eksportida .txt-failina. Loa andmiseks hiljem valige uuesti $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Sulge"
   }
 }

@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "스크립트를 첨부하려면 로그인하세요. 이 탭에서 로그인하면 첨부됩니다."
+  },
+  "permTitle": {
+    "message": "$SITE$ 액세스를 허용하시겠습니까?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "$SITE$에 스크립트를 첨부하려면 확장 프로그램에 해당 사이트 액세스 권한이 필요합니다. 이 권한은 사용자가 연 채팅에 스크립트를 첨부하고 요청을 입력하는 데에만 사용됩니다. 채팅을 읽거나, 스스로 무언가를 보내거나, 사용자 데이터를 수집하거나 저장하지 않습니다.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "허용"
+  },
+  "permCancel": {
+    "message": "나중에"
+  },
+  "permDenied": {
+    "message": "괜찮습니다. 이 권한이 없으면 확장 프로그램이 $SITE$에 스크립트를 첨부할 수 없습니다. 스크립트 복사나 .txt 파일로 내보내기는 계속 사용할 수 있습니다. 나중에 권한을 주려면 $SITE$을(를) 다시 선택하세요.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "닫기"
   }
 }

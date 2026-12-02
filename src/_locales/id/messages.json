@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Masuk untuk melampirkan transkrip. Transkrip akan dilampirkan setelah Anda masuk di tab ini."
+  },
+  "permTitle": {
+    "message": "Izinkan akses ke $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Untuk melampirkan transkrip di $SITE$, ekstensi memerlukan izin untuk mengakses situs tersebut. Izin ini hanya digunakan untuk melampirkan transkrip dan mengetik permintaan di chat yang Anda buka. Ekstensi tidak membaca chat Anda, tidak mengirim apa pun sendiri, dan tidak mengumpulkan atau menyimpan data Anda.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Izinkan"
+  },
+  "permCancel": {
+    "message": "Nanti saja"
+  },
+  "permDenied": {
+    "message": "Tidak masalah. Tanpa izin ini, ekstensi tidak dapat melampirkan transkrip di $SITE$. Anda tetap dapat menyalin transkrip atau mengekspornya sebagai file .txt. Untuk memberi izin nanti, pilih $SITE$ lagi.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Tutup"
   }
 }

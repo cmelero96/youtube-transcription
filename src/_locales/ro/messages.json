@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Conectează-te pentru a atașa transcrierea. Va fi atașată după ce te conectezi în această filă."
+  },
+  "permTitle": {
+    "message": "Permiți accesul la $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Pentru a atașa transcrierea în $SITE$, extensia are nevoie de permisiunea de a accesa acel site. O folosește doar pentru a atașa transcrierea și a scrie solicitarea în chatul pe care îl deschizi. Nu îți citește conversațiile, nu trimite nimic singură și nu colectează și nu stochează niciuna dintre datele tale.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Permite"
+  },
+  "permCancel": {
+    "message": "Nu acum"
+  },
+  "permDenied": {
+    "message": "Nicio problemă. Fără această permisiune, extensia nu poate atașa transcrierea în $SITE$. Poți în continuare să copiezi transcrierea sau să o exporți ca fișier .txt. Pentru a da permisiunea mai târziu, alege din nou $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Închide"
   }
 }

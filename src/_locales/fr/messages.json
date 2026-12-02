@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Connectez-vous pour joindre la transcription. Elle sera jointe après votre connexion dans cet onglet."
+  },
+  "permTitle": {
+    "message": "Autoriser l'accès à $SITE$ ?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Pour joindre la transcription dans $SITE$, l'extension a besoin d'une autorisation d'accès à ce site. Elle l'utilise uniquement pour joindre la transcription et saisir la demande dans le chat que vous ouvrez. Elle ne lit pas vos conversations, n'envoie rien d'elle-même et ne collecte ni ne stocke aucune de vos données.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Autoriser"
+  },
+  "permCancel": {
+    "message": "Plus tard"
+  },
+  "permDenied": {
+    "message": "Pas de problème. Sans cette autorisation, l'extension ne peut pas joindre la transcription dans $SITE$. Vous pouvez toujours copier la transcription ou l'exporter en fichier .txt. Pour donner l'autorisation plus tard, choisissez à nouveau $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Fermer"
   }
 }

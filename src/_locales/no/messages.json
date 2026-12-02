@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Logg på for å legge ved transkripsjonen. Den legges ved etter at du har logget på i denne fanen."
+  },
+  "permTitle": {
+    "message": "Vil du gi tilgang til $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "For å legge ved transkripsjonen i $SITE$ trenger utvidelsen tillatelse til å bruke det nettstedet. Den bruker bare tillatelsen til å legge ved transkripsjonen og skrive forespørselen i chatten du åpner. Den leser ikke chattene dine, sender ingenting på egen hånd og samler ikke inn eller lagrer noen av dataene dine.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Tillat"
+  },
+  "permCancel": {
+    "message": "Ikke nå"
+  },
+  "permDenied": {
+    "message": "Ikke noe problem. Uten denne tillatelsen kan ikke utvidelsen legge ved transkripsjonen i $SITE$. Du kan fortsatt kopiere transkripsjonen eller eksportere den som en .txt-fil. Velg $SITE$ igjen hvis du vil gi tillatelsen senere.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Lukk"
   }
 }

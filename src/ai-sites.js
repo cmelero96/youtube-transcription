@@ -34,7 +34,7 @@ globalThis.yttxAiSites ??= [
     id: "perplexity",
     name: "Perplexity",
     url: "https://www.perplexity.ai/",
-    hosts: ["www.perplexity.ai", "perplexity.ai"],
+    hosts: ["www.perplexity.ai"],
     editor: "[contenteditable='true'], textarea",
   },
 ];

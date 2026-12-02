@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Hãy đăng nhập để đính kèm bản chép lời. Bản chép lời sẽ được đính kèm sau khi bạn đăng nhập trong thẻ này."
+  },
+  "permTitle": {
+    "message": "Cho phép truy cập $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Để đính kèm bản chép lời trong $SITE$, tiện ích cần quyền truy cập trang web đó. Tiện ích chỉ dùng quyền này để đính kèm bản chép lời và nhập yêu cầu vào cuộc trò chuyện bạn mở. Tiện ích không đọc các cuộc trò chuyện của bạn, không tự gửi gì và không thu thập hay lưu trữ bất kỳ dữ liệu nào của bạn.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Cho phép"
+  },
+  "permCancel": {
+    "message": "Để sau"
+  },
+  "permDenied": {
+    "message": "Không sao. Nếu không có quyền này, tiện ích không thể đính kèm bản chép lời trong $SITE$. Bạn vẫn có thể sao chép bản chép lời hoặc xuất thành tệp .txt. Để cấp quyền sau, hãy chọn lại $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Đóng"
   }
 }

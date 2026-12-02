@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Prijavite se da biste priložili transkript. Bit će priložen nakon prijave na ovoj kartici."
+  },
+  "permTitle": {
+    "message": "Dopustiti pristup usluzi $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Da bi priložilo transkript u $SITE$, proširenju je potrebno dopuštenje za pristup toj web-lokaciji. Koristi ga samo za prilaganje transkripta i upisivanje zahtjeva u chat koji otvorite. Ne čita vaše razgovore, ništa ne šalje samo i ne prikuplja niti pohranjuje vaše podatke.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Dopusti"
+  },
+  "permCancel": {
+    "message": "Ne sada"
+  },
+  "permDenied": {
+    "message": "Nema problema. Bez ovog dopuštenja proširenje ne može priložiti transkript u $SITE$. I dalje možete kopirati transkript ili ga izvesti kao .txt datoteku. Da biste kasnije dali dopuštenje, ponovno odaberite $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Zatvori"
   }
 }

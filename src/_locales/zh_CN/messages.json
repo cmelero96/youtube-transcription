@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "请登录以附加转写文稿。在此标签页中登录后即会附加。"
+  },
+  "permTitle": {
+    "message": "允许访问 $SITE$？",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "要在 $SITE$ 中附加转写文稿，扩展程序需要访问该网站的权限。此权限仅用于在你打开的聊天中附加转写文稿并输入请求。扩展程序不会读取你的聊天，不会自行发送任何内容，也不会收集或存储你的任何数据。",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "允许"
+  },
+  "permCancel": {
+    "message": "暂不"
+  },
+  "permDenied": {
+    "message": "没关系。没有此权限，扩展程序无法在 $SITE$ 中附加转写文稿。你仍然可以复制转写文稿或将其导出为 .txt 文件。如需稍后授予权限，请再次选择 $SITE$。",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "关闭"
   }
 }

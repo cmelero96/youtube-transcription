@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Mag-sign in para i-attach ang transcript. Ia-attach ito pagkatapos mong mag-sign in sa tab na ito."
+  },
+  "permTitle": {
+    "message": "Payagan ang access sa $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Para ma-attach ang transcript sa $SITE$, kailangan ng extension ng pahintulot na i-access ang site na iyon. Ginagamit lang nito ang pahintulot para i-attach ang transcript at i-type ang request sa chat na bubuksan mo. Hindi nito binabasa ang mga chat mo, wala itong ipinapadala nang kusa, at hindi ito nangongolekta o nag-iimbak ng anumang data mo.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Payagan"
+  },
+  "permCancel": {
+    "message": "Hindi ngayon"
+  },
+  "permDenied": {
+    "message": "Walang problema. Kung wala ang pahintulot na ito, hindi ma-attach ng extension ang transcript sa $SITE$. Puwede mo pa ring kopyahin ang transcript o i-export ito bilang .txt file. Para magbigay ng pahintulot sa ibang pagkakataon, piliin ulit ang $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Isara"
   }
 }

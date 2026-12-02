@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Zaloguj się, aby dołączyć transkrypcję. Zostanie dołączona po zalogowaniu w tej karcie."
+  },
+  "permTitle": {
+    "message": "Zezwolić na dostęp do $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Aby dołączyć transkrypcję w $SITE$, rozszerzenie potrzebuje uprawnienia do tej witryny. Używa go tylko do dołączenia transkrypcji i wpisania prośby w czacie, który otworzysz. Nie czyta Twoich rozmów, niczego samo nie wysyła i nie zbiera ani nie przechowuje żadnych Twoich danych.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Zezwól"
+  },
+  "permCancel": {
+    "message": "Nie teraz"
+  },
+  "permDenied": {
+    "message": "Nie ma problemu. Bez tego uprawnienia rozszerzenie nie może dołączyć transkrypcji w $SITE$. Nadal możesz skopiować transkrypcję lub wyeksportować ją jako plik .txt. Aby udzielić uprawnienia później, wybierz ponownie $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Zamknij"
   }
 }

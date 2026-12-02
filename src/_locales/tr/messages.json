@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Transkripti eklemek için oturum açın. Bu sekmede oturum açtıktan sonra eklenir."
+  },
+  "permTitle": {
+    "message": "$SITE$ erişimine izin verilsin mi?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Transkripti $SITE$ üzerinde eklemek için uzantının bu siteye erişim iznine ihtiyacı var. Bu izni yalnızca transkripti eklemek ve açtığınız sohbete isteği yazmak için kullanır. Sohbetlerinizi okumaz, kendi başına hiçbir şey göndermez ve hiçbir verinizi toplamaz veya saklamaz.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "İzin ver"
+  },
+  "permCancel": {
+    "message": "Şimdi değil"
+  },
+  "permDenied": {
+    "message": "Sorun değil. Bu izin olmadan uzantı transkripti $SITE$ üzerinde ekleyemez. Transkripti yine de kopyalayabilir veya .txt dosyası olarak dışa aktarabilirsiniz. İzni daha sonra vermek için $SITE$ seçeneğini yeniden seçin.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Kapat"
   }
 }

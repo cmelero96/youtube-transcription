@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Prisijunkite, kad pridėtumėte transkripciją. Ji bus pridėta, kai prisijungsite šiame skirtuke."
+  },
+  "permTitle": {
+    "message": "Leisti pasiekti $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Kad galėtų pridėti transkripciją $SITE$, plėtiniui reikia leidimo pasiekti šią svetainę. Jis jį naudoja tik transkripcijai pridėti ir užklausai įrašyti jūsų atidarytame pokalbyje. Jis neskaito jūsų pokalbių, nieko pats nesiunčia ir nerenka bei nesaugo jokių jūsų duomenų.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Leisti"
+  },
+  "permCancel": {
+    "message": "Ne dabar"
+  },
+  "permDenied": {
+    "message": "Nieko tokio. Be šio leidimo plėtinys negali pridėti transkripcijos $SITE$. Vis tiek galite nukopijuoti transkripciją arba eksportuoti ją kaip .txt failą. Norėdami suteikti leidimą vėliau, dar kartą pasirinkite $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Uždaryti"
   }
 }

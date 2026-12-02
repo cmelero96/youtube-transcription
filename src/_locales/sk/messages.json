@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Prihláste sa, aby ste mohli priložiť prepis. Priloží sa po prihlásení na tejto karte."
+  },
+  "permTitle": {
+    "message": "Povoliť prístup k $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Aby rozšírenie mohlo priložiť prepis v $SITE$, potrebuje povolenie na prístup k tomuto webu. Používa ho len na priloženie prepisu a zadanie požiadavky do chatu, ktorý otvoríte. Nečíta vaše chaty, nič samo neodosiela a nezhromažďuje ani neukladá žiadne vaše údaje.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Povoliť"
+  },
+  "permCancel": {
+    "message": "Teraz nie"
+  },
+  "permDenied": {
+    "message": "Nevadí. Bez tohto povolenia rozšírenie nemôže priložiť prepis v $SITE$. Prepis môžete naďalej kopírovať alebo exportovať ako súbor .txt. Ak chcete povolenie udeliť neskôr, znova vyberte $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Zavrieť"
   }
 }

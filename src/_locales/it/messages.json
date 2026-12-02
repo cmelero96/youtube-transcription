@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Accedi per allegare la trascrizione. Verrà allegata dopo l'accesso in questa scheda."
+  },
+  "permTitle": {
+    "message": "Consentire l'accesso a $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Per allegare la trascrizione in $SITE$, l'estensione ha bisogno dell'autorizzazione ad accedere a quel sito. La usa solo per allegare la trascrizione e scrivere la richiesta nella chat che apri. Non legge le tue chat, non invia nulla da sola e non raccoglie né salva nessun tuo dato.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Consenti"
+  },
+  "permCancel": {
+    "message": "Non ora"
+  },
+  "permDenied": {
+    "message": "Nessun problema. Senza questa autorizzazione, l'estensione non può allegare la trascrizione in $SITE$. Puoi comunque copiare la trascrizione o esportarla come file .txt. Per dare l'autorizzazione in seguito, scegli di nuovo $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Chiudi"
   }
 }

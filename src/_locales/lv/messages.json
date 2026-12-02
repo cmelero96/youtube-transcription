@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Pierakstieties, lai pievienotu transkripciju. Tā tiks pievienota pēc pierakstīšanās šajā cilnē."
+  },
+  "permTitle": {
+    "message": "Vai atļaut piekļuvi pakalpojumam $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Lai pievienotu transkripciju pakalpojumā $SITE$, paplašinājumam ir nepieciešama atļauja piekļūt šai vietnei. Tas to izmanto tikai, lai pievienotu transkripciju un ierakstītu pieprasījumu jūsu atvērtajā tērzēšanā. Tas nelasa jūsu tērzēšanas, neko pats nenosūta un nevāc un neglabā jūsu datus.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Atļaut"
+  },
+  "permCancel": {
+    "message": "Ne tagad"
+  },
+  "permDenied": {
+    "message": "Nekas. Bez šīs atļaujas paplašinājums nevar pievienot transkripciju pakalpojumā $SITE$. Jūs joprojām varat kopēt transkripciju vai eksportēt to kā .txt failu. Lai atļauju sniegtu vēlāk, vēlreiz izvēlieties $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Aizvērt"
   }
 }

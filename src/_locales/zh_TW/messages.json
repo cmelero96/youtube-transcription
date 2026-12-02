@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "請登入以附加轉錄稿。在此分頁登入後即會附加。"
+  },
+  "permTitle": {
+    "message": "要允許存取 $SITE$ 嗎？",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "如要在 $SITE$ 中附加轉錄稿，擴充功能需要存取該網站的權限。這項權限只會用來在你開啟的聊天中附加轉錄稿並輸入要求。擴充功能不會讀取你的聊天內容、不會自行傳送任何內容，也不會收集或儲存你的任何資料。",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "允許"
+  },
+  "permCancel": {
+    "message": "暫時不要"
+  },
+  "permDenied": {
+    "message": "沒關係。沒有這項權限，擴充功能就無法在 $SITE$ 中附加轉錄稿。你仍然可以複製轉錄稿或將其匯出為 .txt 檔案。如要稍後授予權限，請再次選擇 $SITE$。",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "關閉"
   }
 }

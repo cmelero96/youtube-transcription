@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Log masuk untuk melampirkan transkrip. Ia akan dilampirkan selepas anda log masuk dalam tab ini."
+  },
+  "permTitle": {
+    "message": "Benarkan akses kepada $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Untuk melampirkan transkrip dalam $SITE$, sambungan memerlukan kebenaran untuk mengakses tapak itu. Ia hanya menggunakan kebenaran ini untuk melampirkan transkrip dan menaip permintaan dalam sembang yang anda buka. Ia tidak membaca sembang anda, tidak menghantar apa-apa sendiri dan tidak mengumpul atau menyimpan sebarang data anda.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Benarkan"
+  },
+  "permCancel": {
+    "message": "Bukan sekarang"
+  },
+  "permDenied": {
+    "message": "Tiada masalah. Tanpa kebenaran ini, sambungan tidak dapat melampirkan transkrip dalam $SITE$. Anda masih boleh menyalin transkrip atau mengeksportnya sebagai fail .txt. Untuk memberikan kebenaran kemudian, pilih $SITE$ sekali lagi.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Tutup"
   }
 }

@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Inicia la sessió per adjuntar la transcripció. S'adjuntarà quan iniciïs la sessió en aquesta pestanya."
+  },
+  "permTitle": {
+    "message": "Vols permetre l'accés a $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Per adjuntar la transcripció a $SITE$, l'extensió necessita permís per accedir a aquest lloc. Només fa servir aquest permís per adjuntar la transcripció i escriure la petició al xat que obris. No llegeix els teus xats, no envia res pel seu compte i no recull ni desa cap de les teves dades.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Permet"
+  },
+  "permCancel": {
+    "message": "Ara no"
+  },
+  "permDenied": {
+    "message": "Cap problema. Sense aquest permís, l'extensió no pot adjuntar la transcripció a $SITE$. Encara pots copiar la transcripció o exportar-la com a fitxer .txt. Per donar el permís més endavant, torna a triar $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Tanca"
   }
 }

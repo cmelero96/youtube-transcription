@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Přihlaste se, abyste mohli přiložit přepis. Přiloží se po přihlášení na této kartě."
+  },
+  "permTitle": {
+    "message": "Povolit přístup k $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Aby rozšíření mohlo přiložit přepis v $SITE$, potřebuje oprávnění k přístupu na tento web. Používá ho jen k přiložení přepisu a zadání požadavku do chatu, který otevřete. Nečte vaše chaty, nic samo neodesílá a neshromažďuje ani neukládá žádná vaše data.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Povolit"
+  },
+  "permCancel": {
+    "message": "Teď ne"
+  },
+  "permDenied": {
+    "message": "Nevadí. Bez tohoto oprávnění rozšíření nemůže přiložit přepis v $SITE$. Přepis můžete dál kopírovat nebo exportovat jako soubor .txt. Pokud chcete oprávnění udělit později, vyberte znovu $SITE$.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Zavřít"
   }
 }

@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Kirjaudu sisään, niin voit liittää transkription. Se liitetään, kun olet kirjautunut tällä välilehdellä."
+  },
+  "permTitle": {
+    "message": "Sallitaanko pääsy palveluun $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Jotta laajennus voi liittää transkription palveluun $SITE$, se tarvitsee luvan käyttää sivustoa. Se käyttää lupaa vain transkription liittämiseen ja pyynnön kirjoittamiseen avaamaasi keskusteluun. Se ei lue keskustelujasi, ei lähetä mitään itse eikä kerää tai tallenna tietojasi.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Salli"
+  },
+  "permCancel": {
+    "message": "Ei nyt"
+  },
+  "permDenied": {
+    "message": "Ei hätää. Ilman tätä lupaa laajennus ei voi liittää transkriptiota palveluun $SITE$. Voit edelleen kopioida transkription tai viedä sen .txt-tiedostona. Jos haluat antaa luvan myöhemmin, valitse $SITE$ uudelleen.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Sulje"
   }
 }

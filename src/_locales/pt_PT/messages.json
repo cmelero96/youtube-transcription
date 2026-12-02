@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Inicie sessão para anexar a transcrição. Será anexada depois de iniciar sessão neste separador."
+  },
+  "permTitle": {
+    "message": "Permitir o acesso a $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Para anexar a transcrição em $SITE$, a extensão precisa de permissão para aceder a esse site. Só usa esta permissão para anexar a transcrição e escrever o pedido no chat que abrir. Não lê as suas conversas, não envia nada por iniciativa própria e não recolhe nem guarda nenhum dos seus dados.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Permitir"
+  },
+  "permCancel": {
+    "message": "Agora não"
+  },
+  "permDenied": {
+    "message": "Não há problema. Sem esta permissão, a extensão não consegue anexar a transcrição em $SITE$. Pode continuar a copiar a transcrição ou exportá-la como ficheiro .txt. Para dar a permissão mais tarde, escolha $SITE$ novamente.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Fechar"
   }
 }

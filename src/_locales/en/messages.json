@@ -54,5 +54,47 @@
   "aiSignIn": {
     "message": "Sign in to attach the transcript. It is attached after you sign in in this tab.",
     "description": "Notice on the AI site when the user must sign in before the transcript file can be attached."
+  },
+  "permTitle": {
+    "message": "Allow access to $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    },
+    "description": "Title of the window that asks for access to an AI site. $SITE$ is the AI name."
+  },
+  "permBody": {
+    "message": "To attach the transcript in $SITE$, the extension needs permission to access that site. It uses this permission only to attach the transcript and type the prompt in the chat that you open. It does not read your chats, sends nothing on its own, and does not collect or store any of your data.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    },
+    "description": "Explains, before Chrome asks, why the extension needs access to the AI site. $SITE$ is the AI name."
+  },
+  "permAllow": {
+    "message": "Allow",
+    "description": "Button that opens Chrome's permission dialog."
+  },
+  "permCancel": {
+    "message": "Not now",
+    "description": "Button that declines the permission."
+  },
+  "permDenied": {
+    "message": "No problem. Without this permission, the extension cannot attach the transcript in $SITE$. You can still copy the transcription or export it as a .txt file. To give the permission later, choose $SITE$ again.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    },
+    "description": "Shown when the user declines the permission. $SITE$ is the AI name."
+  },
+  "permClose": {
+    "message": "Close",
+    "description": "Button that closes the permission window."
   }
 }

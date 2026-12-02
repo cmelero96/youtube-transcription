@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Logga in för att bifoga transkriptet. Det bifogas när du har loggat in på den här fliken."
+  },
+  "permTitle": {
+    "message": "Tillåta åtkomst till $SITE$?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "För att bifoga transkriptet i $SITE$ behöver tillägget behörighet till den webbplatsen. Det använder den bara för att bifoga transkriptet och skriva in frågan i chatten som du öppnar. Det läser inte dina chattar, skickar ingenting på egen hand och samlar inte in eller sparar några av dina uppgifter.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Tillåt"
+  },
+  "permCancel": {
+    "message": "Inte nu"
+  },
+  "permDenied": {
+    "message": "Inga problem. Utan den här behörigheten kan tillägget inte bifoga transkriptet i $SITE$. Du kan fortfarande kopiera transkriptet eller exportera det som en .txt-fil. Välj $SITE$ igen om du vill ge behörigheten senare.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Stäng"
   }
 }

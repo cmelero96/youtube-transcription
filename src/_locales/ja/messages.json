@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "文字起こしを添付するにはログインしてください。このタブでログインすると添付されます。"
+  },
+  "permTitle": {
+    "message": "$SITE$ へのアクセスを許可しますか？",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "$SITE$ に文字起こしを添付するには、拡張機能にそのサイトへのアクセス許可が必要です。この許可は、開いたチャットに文字起こしを添付してリクエストを入力するためだけに使われます。チャットを読み取ったり、自動で何かを送信したり、データを収集・保存したりすることはありません。",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "許可"
+  },
+  "permCancel": {
+    "message": "今はしない"
+  },
+  "permDenied": {
+    "message": "問題ありません。この許可がないと、拡張機能は $SITE$ に文字起こしを添付できません。文字起こしのコピーや .txt ファイルとしてのエクスポートは引き続き使えます。後で許可するには、もう一度 $SITE$ を選んでください。",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "閉じる"
   }
 }

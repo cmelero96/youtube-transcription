@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Melden Sie sich an, um das Transkript anzuhängen. Es wird nach der Anmeldung in diesem Tab angehängt."
+  },
+  "permTitle": {
+    "message": "Zugriff auf $SITE$ erlauben?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Um das Transkript in $SITE$ anzuhängen, braucht die Erweiterung die Berechtigung, auf diese Website zuzugreifen. Sie nutzt sie nur, um das Transkript anzuhängen und die Anfrage in den Chat einzugeben, den Sie öffnen. Sie liest Ihre Chats nicht, sendet nichts von selbst und erfasst oder speichert keine Ihrer Daten.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Erlauben"
+  },
+  "permCancel": {
+    "message": "Nicht jetzt"
+  },
+  "permDenied": {
+    "message": "Kein Problem. Ohne diese Berechtigung kann die Erweiterung das Transkript nicht in $SITE$ anhängen. Sie können das Transkript weiterhin kopieren oder als .txt-Datei exportieren. Um die Berechtigung später zu erteilen, wählen Sie $SITE$ erneut.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Schließen"
   }
 }

@@ -40,5 +40,41 @@
   },
   "aiSignIn": {
     "message": "Log in om het transcript toe te voegen. Het wordt toegevoegd nadat je in dit tabblad bent ingelogd."
+  },
+  "permTitle": {
+    "message": "Toegang tot $SITE$ toestaan?",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permBody": {
+    "message": "Om het transcript in $SITE$ toe te voegen, heeft de extensie toestemming nodig voor die website. Ze gebruikt die alleen om het transcript toe te voegen en de vraag te typen in de chat die je opent. Ze leest je chats niet, verstuurt niets uit zichzelf en verzamelt of bewaart geen gegevens van je.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permAllow": {
+    "message": "Toestaan"
+  },
+  "permCancel": {
+    "message": "Niet nu"
+  },
+  "permDenied": {
+    "message": "Geen probleem. Zonder deze toestemming kan de extensie het transcript niet toevoegen in $SITE$. Je kunt het transcript nog steeds kopiëren of exporteren als .txt-bestand. Kies later opnieuw $SITE$ om de toestemming te geven.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "Claude"
+      }
+    }
+  },
+  "permClose": {
+    "message": "Sluiten"
   }
 }
