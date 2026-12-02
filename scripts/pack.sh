@@ -12,7 +12,8 @@ rm -f "$zip_path"
 if command -v zip >/dev/null; then
   (cd src && zip -qr "../$zip_path" . -x '.*')
 else
-  # Git Bash on Windows has no zip; PowerShell does.
-  powershell.exe -NoProfile -Command "Compress-Archive -Path 'src/*' -DestinationPath '$zip_path'"
+  # Windows: the built-in bsdtar writes a zip with forward slashes, which the
+  # Chrome Web Store needs. PowerShell's Compress-Archive writes backslashes.
+  (cd src && /c/Windows/System32/tar.exe -a -c -f "../$zip_path" *)
 fi
 echo "$zip_path"
