@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Kažkas nepavyko. Įkelkite puslapį iš naujo ir bandykite dar kartą."
+  },
+  "actionAskAi": {
+    "message": "Paprašyti DI apibendrinti"
+  },
+  "aiPrompt": {
+    "message": "Prašau, apibendrink šį vaizdo įrašą."
+  },
+  "statusOpeningAi": {
+    "message": "Atidaromas DI pokalbis…"
+  },
+  "aiSignIn": {
+    "message": "Prisijunkite, kad pridėtumėte transkripciją. Ji bus pridėta, kai prisijungsite šiame skirtuke."
   }
 }

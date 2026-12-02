@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Došlo je do pogreške. Ponovno učitajte stranicu i pokušajte ponovo."
+  },
+  "actionAskAi": {
+    "message": "Zatraži sažetak od AI-ja"
+  },
+  "aiPrompt": {
+    "message": "Molim te, sažmi ovaj videozapis."
+  },
+  "statusOpeningAi": {
+    "message": "Otvaranje AI chata…"
+  },
+  "aiSignIn": {
+    "message": "Prijavite se da biste priložili transkript. Bit će priložen nakon prijave na ovoj kartici."
   }
 }

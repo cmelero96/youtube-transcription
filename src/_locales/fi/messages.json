@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Jokin meni vikaan. Lataa sivu uudelleen ja yritä uudestaan."
+  },
+  "actionAskAi": {
+    "message": "Pyydä tekoälyä tiivistämään"
+  },
+  "aiPrompt": {
+    "message": "Tiivistä tämä video, kiitos."
+  },
+  "statusOpeningAi": {
+    "message": "Avataan tekoälykeskustelu…"
+  },
+  "aiSignIn": {
+    "message": "Kirjaudu sisään, niin voit liittää transkription. Se liitetään, kun olet kirjautunut tällä välilehdellä."
   }
 }

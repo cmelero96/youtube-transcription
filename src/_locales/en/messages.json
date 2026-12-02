@@ -38,5 +38,21 @@
   "errorGeneric": {
     "message": "Something went wrong. Reload the page and try again.",
     "description": "Unexpected error."
+  },
+  "actionAskAi": {
+    "message": "Ask an AI to summarize",
+    "description": "Popup menu item and tooltip of the button that opens the list of AI chats."
+  },
+  "aiPrompt": {
+    "message": "Please summarize this video.",
+    "description": "Prompt typed into the AI chat, next to the attached transcript. It is not sent."
+  },
+  "statusOpeningAi": {
+    "message": "Opening the AI chat…",
+    "description": "Shown while the AI chat opens in a new tab."
+  },
+  "aiSignIn": {
+    "message": "Sign in to attach the transcript. It is attached after you sign in in this tab.",
+    "description": "Notice on the AI site when the user must sign in before the transcript file can be attached."
   }
 }

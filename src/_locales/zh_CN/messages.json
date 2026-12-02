@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "出了点问题。请重新加载页面后重试。"
+  },
+  "actionAskAi": {
+    "message": "让 AI 总结"
+  },
+  "aiPrompt": {
+    "message": "请总结这个视频。"
+  },
+  "statusOpeningAi": {
+    "message": "正在打开 AI 聊天…"
+  },
+  "aiSignIn": {
+    "message": "请登录以附加转写文稿。在此标签页中登录后即会附加。"
   }
 }

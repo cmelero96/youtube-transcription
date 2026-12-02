@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Midagi läks valesti. Laadige leht uuesti ja proovige uuesti."
+  },
+  "actionAskAi": {
+    "message": "Palu tehisintellektil kokku võtta"
+  },
+  "aiPrompt": {
+    "message": "Palun võta see video kokku."
+  },
+  "statusOpeningAi": {
+    "message": "Tehisintellekti vestluse avamine…"
+  },
+  "aiSignIn": {
+    "message": "Transkriptsiooni lisamiseks logige sisse. See lisatakse pärast sellel vahelehel sisselogimist."
   }
 }

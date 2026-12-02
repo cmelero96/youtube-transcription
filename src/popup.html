@@ -8,9 +8,12 @@
     <div class="menu" role="menu">
       <button type="button" class="item" role="menuitem" data-action="copy" data-icon="copy" data-label="actionCopy"></button>
       <button type="button" class="item" role="menuitem" data-action="export" data-icon="export" data-label="actionExport"></button>
+      <button type="button" class="item" role="menuitem" data-action="ai-toggle" data-icon="sparkle" data-label="actionAskAi" aria-haspopup="true" aria-expanded="false" aria-controls="ai-list"></button>
+      <div class="submenu" id="ai-list" role="group" hidden></div>
     </div>
     <p class="status" role="status" aria-live="polite" hidden></p>
     <script src="icons.js"></script>
+    <script src="ai-sites.js"></script>
     <script src="popup.js"></script>
   </body>
 </html>

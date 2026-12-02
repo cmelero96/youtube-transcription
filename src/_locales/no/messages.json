@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Noe gikk galt. Last inn siden på nytt og prøv igjen."
+  },
+  "actionAskAi": {
+    "message": "Be en KI om et sammendrag"
+  },
+  "aiPrompt": {
+    "message": "Vennligst oppsummer denne videoen."
+  },
+  "statusOpeningAi": {
+    "message": "Åpner KI-chatten…"
+  },
+  "aiSignIn": {
+    "message": "Logg på for å legge ved transkripsjonen. Den legges ved etter at du har logget på i denne fanen."
   }
 }

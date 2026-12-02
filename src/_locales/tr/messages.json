@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Bir sorun oluştu. Sayfayı yenileyip tekrar deneyin."
+  },
+  "actionAskAi": {
+    "message": "Bir yapay zekâdan özet iste"
+  },
+  "aiPrompt": {
+    "message": "Lütfen bu videoyu özetle."
+  },
+  "statusOpeningAi": {
+    "message": "Yapay zekâ sohbeti açılıyor…"
+  },
+  "aiSignIn": {
+    "message": "Transkripti eklemek için oturum açın. Bu sekmede oturum açtıktan sonra eklenir."
   }
 }

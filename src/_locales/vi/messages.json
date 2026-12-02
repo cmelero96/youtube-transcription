@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Đã xảy ra lỗi. Hãy tải lại trang và thử lại."
+  },
+  "actionAskAi": {
+    "message": "Nhờ AI tóm tắt"
+  },
+  "aiPrompt": {
+    "message": "Hãy tóm tắt video này."
+  },
+  "statusOpeningAi": {
+    "message": "Đang mở cuộc trò chuyện với AI…"
+  },
+  "aiSignIn": {
+    "message": "Hãy đăng nhập để đính kèm bản chép lời. Bản chép lời sẽ được đính kèm sau khi bạn đăng nhập trong thẻ này."
   }
 }

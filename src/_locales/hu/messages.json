@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Hiba történt. Töltsd újra az oldalt, és próbáld újra."
+  },
+  "actionAskAi": {
+    "message": "Összefoglaló kérése egy MI-től"
+  },
+  "aiPrompt": {
+    "message": "Kérlek, foglald össze ezt a videót."
+  },
+  "statusOpeningAi": {
+    "message": "Az MI-csevegés megnyitása…"
+  },
+  "aiSignIn": {
+    "message": "Jelentkezz be az átirat csatolásához. A bejelentkezés után ezen a lapon csatoljuk."
   }
 }

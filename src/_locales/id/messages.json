@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Terjadi kesalahan. Muat ulang halaman dan coba lagi."
+  },
+  "actionAskAi": {
+    "message": "Minta AI meringkas"
+  },
+  "aiPrompt": {
+    "message": "Tolong ringkas video ini."
+  },
+  "statusOpeningAi": {
+    "message": "Membuka chat AI…"
+  },
+  "aiSignIn": {
+    "message": "Masuk untuk melampirkan transkrip. Transkrip akan dilampirkan setelah Anda masuk di tab ini."
   }
 }

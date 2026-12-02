@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "May nangyaring mali. I-reload ang page at subukan ulit."
+  },
+  "actionAskAi": {
+    "message": "Ipabuod sa isang AI"
+  },
+  "aiPrompt": {
+    "message": "Pakibuod ang video na ito."
+  },
+  "statusOpeningAi": {
+    "message": "Binubuksan ang AI chat…"
+  },
+  "aiSignIn": {
+    "message": "Mag-sign in para i-attach ang transcript. Ia-attach ito pagkatapos mong mag-sign in sa tab na ito."
   }
 }

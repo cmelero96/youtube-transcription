@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Něco se pokazilo. Načtěte stránku znovu a zkuste to znovu."
+  },
+  "actionAskAi": {
+    "message": "Požádat AI o shrnutí"
+  },
+  "aiPrompt": {
+    "message": "Shrň prosím toto video."
+  },
+  "statusOpeningAi": {
+    "message": "Otevírání chatu s AI…"
+  },
+  "aiSignIn": {
+    "message": "Přihlaste se, abyste mohli přiložit přepis. Přiloží se po přihlášení na této kartě."
   }
 }

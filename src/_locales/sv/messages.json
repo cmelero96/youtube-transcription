@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Något gick fel. Läs in sidan igen och försök på nytt."
+  },
+  "actionAskAi": {
+    "message": "Be en AI sammanfatta"
+  },
+  "aiPrompt": {
+    "message": "Sammanfatta den här videon, tack."
+  },
+  "statusOpeningAi": {
+    "message": "Öppnar AI-chatten…"
+  },
+  "aiSignIn": {
+    "message": "Logga in för att bifoga transkriptet. Det bifogas när du har loggat in på den här fliken."
   }
 }

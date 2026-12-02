@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Er is iets misgegaan. Laad de pagina opnieuw en probeer het nog eens."
+  },
+  "actionAskAi": {
+    "message": "Laat een AI samenvatten"
+  },
+  "aiPrompt": {
+    "message": "Vat deze video alsjeblieft samen."
+  },
+  "statusOpeningAi": {
+    "message": "AI-chat openen…"
+  },
+  "aiSignIn": {
+    "message": "Log in om het transcript toe te voegen. Het wordt toegevoegd nadat je in dit tabblad bent ingelogd."
   }
 }

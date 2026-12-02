@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Prišlo je do napake. Znova naložite stran in poskusite znova."
+  },
+  "actionAskAi": {
+    "message": "Prosi UI za povzetek"
+  },
+  "aiPrompt": {
+    "message": "Prosim, povzemi ta videoposnetek."
+  },
+  "statusOpeningAi": {
+    "message": "Odpiranje klepeta z UI …"
+  },
+  "aiSignIn": {
+    "message": "Prijavite se, da priložite prepis. Priložen bo, ko se prijavite v tem zavihku."
   }
 }

@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Coś poszło nie tak. Odśwież stronę i spróbuj ponownie."
+  },
+  "actionAskAi": {
+    "message": "Poproś AI o streszczenie"
+  },
+  "aiPrompt": {
+    "message": "Streść, proszę, ten film."
+  },
+  "statusOpeningAi": {
+    "message": "Otwieranie czatu AI…"
+  },
+  "aiSignIn": {
+    "message": "Zaloguj się, aby dołączyć transkrypcję. Zostanie dołączona po zalogowaniu w tej karcie."
   }
 }

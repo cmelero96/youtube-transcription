@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Radās kļūda. Pārlādējiet lapu un mēģiniet vēlreiz."
+  },
+  "actionAskAi": {
+    "message": "Lūgt MI izveidot kopsavilkumu"
+  },
+  "aiPrompt": {
+    "message": "Lūdzu, izveido šī video kopsavilkumu."
+  },
+  "statusOpeningAi": {
+    "message": "Notiek MI tērzēšanas atvēršana…"
+  },
+  "aiSignIn": {
+    "message": "Pierakstieties, lai pievienotu transkripciju. Tā tiks pievienota pēc pierakstīšanās šajā cilnē."
   }
 }

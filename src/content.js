@@ -163,7 +163,7 @@
     }, FEEDBACK_MS);
   }
 
-  function createButton(icon, labelKey, doneKey, action) {
+  function createButton(icon, labelKey, onClick) {
     const button = document.createElement("button");
     const label = t(labelKey);
     button.type = "button";
@@ -171,23 +171,110 @@
     button.dataset.icon = icon;
     button.setAttribute("aria-label", label);
     button.append(yttxIcons.create(icon));
-    const show = () => button.classList.contains("yttx-feedback") || showTooltip(button, label);
-    const hide = () => button.classList.contains("yttx-feedback") || hideTooltip();
+    const busy = () => button.classList.contains("yttx-feedback") || button.getAttribute("aria-expanded") === "true";
+    const show = () => busy() || showTooltip(button, label);
+    const hide = () => busy() || hideTooltip();
     button.addEventListener("mouseenter", show);
     button.addEventListener("focus", () => button.matches(":focus-visible") && show());
     button.addEventListener("mouseleave", hide);
     button.addEventListener("blur", hide);
-    button.addEventListener("click", async () => {
-      try {
-        await action(await readTranscript({ autoOpen: false }));
-        showFeedback(button, "check", t(doneKey));
-      } catch (error) {
-        console.error("[YouTube transcription]", error);
-        showFeedback(button, "error", t(error.messageKey ?? "errorGeneric"));
-      }
-    });
+    button.addEventListener("click", () => onClick(button));
     return button;
   }
+
+  /** Runs an action on the transcript and shows its result on the button. */
+  async function runWithFeedback(button, doneKey, action) {
+    try {
+      await action(await readTranscript({ autoOpen: false }));
+      showFeedback(button, "check", t(doneKey));
+    } catch (error) {
+      console.error("[YouTube transcription]", error);
+      showFeedback(button, "error", t(error.messageKey ?? "errorGeneric"));
+    }
+  }
+
+  async function askAi(siteId, text) {
+    const response = await chrome.runtime.sendMessage({ type: "yttx:ask-ai", siteId, text, fileName: fileName() });
+    if (!response?.ok) throw new TranscriptError(response?.error ?? "errorGeneric");
+  }
+
+  // --- AI menu ---
+
+  // Like the tooltip, the menu lives outside the clipped panel header. It goes
+  // into <ytd-app>, because YouTube defines its theme colors there.
+  let menu;
+  let menuButton;
+
+  function closeMenu({ restoreFocus = false } = {}) {
+    if (!menu) return;
+    menu.remove();
+    menu = undefined;
+    menuButton.setAttribute("aria-expanded", "false");
+    if (restoreFocus) menuButton.focus();
+    document.removeEventListener("pointerdown", onOutsidePointer, true);
+  }
+
+  function onOutsidePointer(event) {
+    if (!menu.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+  }
+
+  function onMenuKeydown(event) {
+    const items = [...menu.querySelectorAll("[role='menuitem']")];
+    const index = items.indexOf(document.activeElement);
+    const moves = { ArrowDown: index + 1, ArrowUp: index - 1, Home: 0, End: items.length - 1 };
+    if (event.key in moves) {
+      event.preventDefault();
+      items[(moves[event.key] + items.length) % items.length].focus();
+    } else if (event.key === "Escape") {
+      event.preventDefault();
+      closeMenu({ restoreFocus: true });
+    } else if (event.key === "Tab") {
+      closeMenu({ restoreFocus: true });
+    }
+  }
+
+  function openMenu(button) {
+    if (menu) {
+      const wasOpenHere = menuButton === button;
+      closeMenu();
+      if (wasOpenHere) return;
+    }
+    hideTooltip();
+    menuButton = button;
+    menu = document.createElement("div");
+    menu.className = "yttx-menu";
+    menu.setAttribute("role", "menu");
+    menu.setAttribute("aria-label", t("actionAskAi"));
+    for (const site of yttxAiSites) {
+      const item = document.createElement("button");
+      item.type = "button";
+      item.className = "yttx-menu-item";
+      item.setAttribute("role", "menuitem");
+      item.textContent = site.name;
+      item.addEventListener("click", () => {
+        closeMenu({ restoreFocus: true });
+        runWithFeedback(button, "statusOpeningAi", (text) => askAi(site.id, text));
+      });
+      menu.append(item);
+    }
+    menu.addEventListener("keydown", onMenuKeydown);
+    (document.querySelector("ytd-app") ?? document.body).append(menu);
+
+    const rect = button.getBoundingClientRect();
+    menu.style.top = `${rect.bottom + 4}px`;
+    if (getComputedStyle(button).direction === "rtl") {
+      menu.style.right = `${document.documentElement.clientWidth - rect.right}px`;
+    } else {
+      menu.style.left = `${rect.left}px`;
+    }
+    button.setAttribute("aria-expanded", "true");
+    menu.querySelector("[role='menuitem']").focus();
+    document.addEventListener("pointerdown", onOutsidePointer, true);
+  }
+
+  addEventListener("scroll", (event) => menu && !menu.contains(event.target) && closeMenu(), { capture: true, passive: true });
+
+  // --- Buttons in the transcript panel header ---
 
   function decoratePanels() {
     for (const panel of document.querySelectorAll(PANEL)) {
@@ -195,11 +282,18 @@
       const title = container?.querySelector("#title");
       if (!title || container.querySelector(".yttx-actions")) continue;
 
+      const aiButton = createButton("sparkle", "actionAskAi", openMenu);
+      aiButton.setAttribute("aria-haspopup", "menu");
+      aiButton.setAttribute("aria-expanded", "false");
+
       const actions = document.createElement("div");
       actions.className = "yttx-actions";
       actions.append(
-        createButton("copy", "actionCopy", "statusCopied", (text) => navigator.clipboard.writeText(text)),
-        createButton("export", "actionExport", "statusExported", download)
+        createButton("copy", "actionCopy", (button) =>
+          runWithFeedback(button, "statusCopied", (text) => navigator.clipboard.writeText(text))
+        ),
+        createButton("export", "actionExport", (button) => runWithFeedback(button, "statusExported", download)),
+        aiButton
       );
       container.classList.add("yttx-title-row");
       title.after(actions);
@@ -224,8 +318,9 @@
   chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
     if (message?.type !== "yttx:run") return;
     readTranscript({ autoOpen: true })
-      .then((text) => {
+      .then(async (text) => {
         if (message.action === "export") download(text);
+        if (message.action === "ai") await askAi(message.siteId, text);
         // The popup writes to the clipboard itself: the page has no user
         // gesture at this point, so a write from here would be refused.
         sendResponse({ ok: true, text: message.action === "copy" ? text : undefined });

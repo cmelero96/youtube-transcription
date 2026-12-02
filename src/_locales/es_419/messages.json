@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Algo salió mal. Recarga la página y vuelve a intentarlo."
+  },
+  "actionAskAi": {
+    "message": "Pedir un resumen a una IA"
+  },
+  "aiPrompt": {
+    "message": "Por favor, resume este video."
+  },
+  "statusOpeningAi": {
+    "message": "Abriendo el chat de la IA…"
+  },
+  "aiSignIn": {
+    "message": "Inicia sesión para adjuntar la transcripción. Se adjuntará cuando inicies sesión en esta pestaña."
   }
 }

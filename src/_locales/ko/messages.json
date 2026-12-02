@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "문제가 발생했습니다. 페이지를 새로고침한 후 다시 시도하세요."
+  },
+  "actionAskAi": {
+    "message": "AI에게 요약 요청"
+  },
+  "aiPrompt": {
+    "message": "이 동영상을 요약해 주세요."
+  },
+  "statusOpeningAi": {
+    "message": "AI 채팅을 여는 중…"
+  },
+  "aiSignIn": {
+    "message": "스크립트를 첨부하려면 로그인하세요. 이 탭에서 로그인하면 첨부됩니다."
   }
 }

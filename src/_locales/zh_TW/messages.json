@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "發生錯誤。請重新載入頁面後再試一次。"
+  },
+  "actionAskAi": {
+    "message": "請 AI 摘要"
+  },
+  "aiPrompt": {
+    "message": "請摘要這部影片。"
+  },
+  "statusOpeningAi": {
+    "message": "正在開啟 AI 聊天…"
+  },
+  "aiSignIn": {
+    "message": "請登入以附加轉錄稿。在此分頁登入後即會附加。"
   }
 }

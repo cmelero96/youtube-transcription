@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "問題が発生しました。ページを再読み込みしてもう一度お試しください。"
+  },
+  "actionAskAi": {
+    "message": "AI に要約してもらう"
+  },
+  "aiPrompt": {
+    "message": "この動画を要約してください。"
+  },
+  "statusOpeningAi": {
+    "message": "AI チャットを開いています…"
+  },
+  "aiSignIn": {
+    "message": "文字起こしを添付するにはログインしてください。このタブでログインすると添付されます。"
   }
 }

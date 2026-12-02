@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Berlaku ralat. Muat semula halaman dan cuba lagi."
+  },
+  "actionAskAi": {
+    "message": "Minta AI meringkaskan"
+  },
+  "aiPrompt": {
+    "message": "Sila ringkaskan video ini."
+  },
+  "statusOpeningAi": {
+    "message": "Membuka sembang AI…"
+  },
+  "aiSignIn": {
+    "message": "Log masuk untuk melampirkan transkrip. Ia akan dilampirkan selepas anda log masuk dalam tab ini."
   }
 }

@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Une erreur s'est produite. Rechargez la page et réessayez."
+  },
+  "actionAskAi": {
+    "message": "Demander un résumé à une IA"
+  },
+  "aiPrompt": {
+    "message": "Résume cette vidéo, s'il te plaît."
+  },
+  "statusOpeningAi": {
+    "message": "Ouverture du chat de l'IA…"
+  },
+  "aiSignIn": {
+    "message": "Connectez-vous pour joindre la transcription. Elle sera jointe après votre connexion dans cet onglet."
   }
 }

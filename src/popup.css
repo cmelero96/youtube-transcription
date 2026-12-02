@@ -98,3 +98,26 @@ body {
 .status[data-kind="error"] {
   color: var(--error);
 }
+
+.item[data-action="ai-toggle"] .chevron {
+  margin-inline-start: auto;
+  transition: transform 0.15s ease;
+}
+
+.item[aria-expanded="true"] .chevron {
+  transform: rotate(180deg);
+}
+
+.submenu {
+  display: flex;
+  flex-direction: column;
+}
+
+.submenu[hidden] {
+  display: none;
+}
+
+.submenu .item {
+  min-height: 36px;
+  padding-inline-start: 56px;
+}

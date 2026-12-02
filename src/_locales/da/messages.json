@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Noget gik galt. Genindlæs siden, og prøv igen."
+  },
+  "actionAskAi": {
+    "message": "Bed en AI om et resumé"
+  },
+  "aiPrompt": {
+    "message": "Opsummer venligst denne video."
+  },
+  "statusOpeningAi": {
+    "message": "Åbner AI-chatten…"
+  },
+  "aiSignIn": {
+    "message": "Log ind for at vedhæfte transskriptionen. Den vedhæftes, når du har logget ind på denne fane."
   }
 }

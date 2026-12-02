@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "Etwas ist schiefgelaufen. Laden Sie die Seite neu und versuchen Sie es erneut."
+  },
+  "actionAskAi": {
+    "message": "Von einer KI zusammenfassen lassen"
+  },
+  "aiPrompt": {
+    "message": "Bitte fasse dieses Video zusammen."
+  },
+  "statusOpeningAi": {
+    "message": "KI-Chat wird geöffnet…"
+  },
+  "aiSignIn": {
+    "message": "Melden Sie sich an, um das Transkript anzuhängen. Es wird nach der Anmeldung in diesem Tab angehängt."
   }
 }

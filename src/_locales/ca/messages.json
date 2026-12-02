@@ -28,5 +28,17 @@
   },
   "errorGeneric": {
     "message": "S'ha produït un error. Torna a carregar la pàgina i torna-ho a provar."
+  },
+  "actionAskAi": {
+    "message": "Demana un resum a una IA"
+  },
+  "aiPrompt": {
+    "message": "Si us plau, resumeix aquest vídeo."
+  },
+  "statusOpeningAi": {
+    "message": "S'està obrint el xat de la IA…"
+  },
+  "aiSignIn": {
+    "message": "Inicia la sessió per adjuntar la transcripció. S'adjuntarà quan iniciïs la sessió en aquesta pestanya."
   }
 }
