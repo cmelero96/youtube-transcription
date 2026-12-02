@@ -5,13 +5,13 @@
   <!-- Transcript card with a download arrow -->
   <rect x="62" y="62" width="62" height="62" rx="14" fill="#0b1f5c" stroke="#fff" stroke-width="2.5"/>
   <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none">
-    <path d="M73 82h17"/>
-    <path d="M73 95h11"/>
-    <path d="M73 108h17"/>
+    <path d="M73 80h17"/>
+    <path d="M73 93h11"/>
+    <path d="M73 106h17"/>
   </g>
   <g stroke="#7dd3fc" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M106 78v20"/>
-    <path d="M99.5 91.5l6.5 6.5 6.5-6.5"/>
-    <path d="M98 108h16"/>
+    <path d="M106 76v20"/>
+    <path d="M99.5 89.5l6.5 6.5 6.5-6.5"/>
+    <path d="M98 106h16"/>
   </g>
 </svg>
