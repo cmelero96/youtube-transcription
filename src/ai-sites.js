@@ -1,40 +1,59 @@
 // The AI chats offered in "Ask an AI to summarize". Shared by the YouTube
-// content script, the popup, the background worker and the AI site script.
-// Guarded global, because a page can load this file twice.
+// content script, the popup, the background worker, the permission window and
+// the AI site script. Guarded global, because a page can load this file twice.
+//
+// `paths` lists the new-chat pages. The transcript is attached only there,
+// never in an existing conversation, a project or a settings page.
+// `editor` matches only the main message box of the site.
 globalThis.yttxAiSites ??= [
   {
     id: "chatgpt",
     name: "ChatGPT",
     url: "https://chatgpt.com/",
     hosts: ["chatgpt.com"],
-    editor: "#prompt-textarea, #mobile-composer-prompt, [contenteditable='true'], textarea",
+    paths: ["/"],
+    editor: "#prompt-textarea, #mobile-composer-prompt",
   },
   {
     id: "claude",
     name: "Claude",
     url: "https://claude.ai/new",
     hosts: ["claude.ai"],
-    editor: "[data-testid='chat-input'], [contenteditable='true']",
+    paths: ["/new"],
+    editor: "[data-testid='chat-input'][contenteditable='true']",
   },
   {
     id: "gemini",
     name: "Gemini",
     url: "https://gemini.google.com/app",
     hosts: ["gemini.google.com"],
-    editor: "rich-textarea [contenteditable='true'], [contenteditable='true'], textarea",
+    paths: ["/app"],
+    editor: "rich-textarea .ql-editor[contenteditable='true']",
   },
   {
     id: "grok",
     name: "Grok",
     url: "https://grok.com/",
     hosts: ["grok.com"],
-    editor: "[contenteditable='true'], textarea",
+    paths: ["/"],
+    editor: "form [data-query-bar-editor][contenteditable='true']",
   },
   {
     id: "perplexity",
     name: "Perplexity",
     url: "https://www.perplexity.ai/",
     hosts: ["www.perplexity.ai"],
-    editor: "[contenteditable='true'], textarea",
+    paths: ["/"],
+    editor: "[data-lexical-editor='true'][contenteditable='true']",
   },
 ];
+
+/** True when `url` is a new-chat page of `site`. */
+globalThis.yttxIsNewChatPage ??= (site, url) => {
+  try {
+    const { protocol, hostname, pathname } = new URL(url);
+    return protocol === "https:" && site.hosts.includes(hostname) && site.paths.includes(pathname);
+  } catch {
+    return false;
+  }
+};

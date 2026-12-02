@@ -3,7 +3,7 @@
     "message": "Kopiowanie i eksport transkrypcji dla YouTube"
   },
   "extDescription": {
-    "message": "Skopiuj transkrypcję filmu z YouTube do schowka lub wyeksportuj ją jako plik .txt jednym kliknięciem."
+    "message": "Skopiuj transkrypcję filmu z YouTube, wyeksportuj ją jako plik .txt lub otwórz w czacie AI, aby ją streścić."
   },
   "actionCopy": {
     "message": "Kopiuj transkrypcję do schowka"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Aby dołączyć transkrypcję w $SITE$, rozszerzenie potrzebuje uprawnienia do tej witryny. Używa go tylko do dołączenia transkrypcji i wpisania prośby w czacie, który otworzysz. Nie czyta Twoich rozmów, niczego samo nie wysyła i nie zbiera ani nie przechowuje żadnych Twoich danych.",
+    "message": "Aby dołączyć transkrypcję w $SITE$, rozszerzenie potrzebuje uprawnienia do tej witryny. Używa go tylko w karcie czatu, którą dla Ciebie otwiera, aby dołączyć plik transkrypcji i wpisać prośbę. $SITE$ otrzymuje plik zaraz po jego dołączeniu, zanim wyślesz wiadomość. Rozszerzenie nie czyta Twoich rozmów i nie zbiera Twoich danych.",
     "placeholders": {
       "site": {
         "content": "$1",

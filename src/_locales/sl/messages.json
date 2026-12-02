@@ -3,7 +3,7 @@
     "message": "Kopiranje in izvoz prepisov za YouTube"
   },
   "extDescription": {
-    "message": "Z enim klikom kopirajte prepis videoposnetka v YouTubu v odložišče ali ga izvozite kot datoteko .txt."
+    "message": "Kopirajte prepis videoposnetka v YouTubu, ga izvozite kot datoteko .txt ali ga odprite v klepetu z UI za povzetek."
   },
   "actionCopy": {
     "message": "Kopiraj prepis v odložišče"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Za prilaganje prepisa v $SITE$ razširitev potrebuje dovoljenje za dostop do tega spletnega mesta. Uporablja ga le za prilaganje prepisa in vnos poziva v klepet, ki ga odprete. Ne bere vaših klepetov, ničesar ne pošilja sama in ne zbira ali shranjuje vaših podatkov.",
+    "message": "Za prilaganje prepisa v $SITE$ razširitev potrebuje dovoljenje za dostop do tega spletnega mesta. Uporablja ga le v zavihku klepeta, ki ga odpre za vas, da priloži datoteko s prepisom in vnese poziv. $SITE$ prejme datoteko takoj, ko je priložena, še preden pošljete sporočilo. Razširitev ne bere vaših klepetov in ne zbira vaših podatkov.",
     "placeholders": {
       "site": {
         "content": "$1",

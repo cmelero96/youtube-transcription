@@ -3,7 +3,7 @@
     "message": "Copia ed esporta trascrizioni per YouTube"
   },
   "extDescription": {
-    "message": "Copia la trascrizione di un video di YouTube negli appunti o esportala come file .txt con un clic."
+    "message": "Copia la trascrizione di un video di YouTube, esportala come file .txt o aprila in una chat IA per riassumerla."
   },
   "actionCopy": {
     "message": "Copia la trascrizione negli appunti"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Per allegare la trascrizione in $SITE$, l'estensione ha bisogno dell'autorizzazione ad accedere a quel sito. La usa solo per allegare la trascrizione e scrivere la richiesta nella chat che apri. Non legge le tue chat, non invia nulla da sola e non raccoglie né salva nessun tuo dato.",
+    "message": "Per allegare la trascrizione in $SITE$, l'estensione ha bisogno dell'autorizzazione ad accedere a quel sito. La usa solo nella scheda di chat che apre per te, per allegare il file della trascrizione e scrivere la richiesta. $SITE$ riceve il file appena viene allegato, prima che tu invii il messaggio. L'estensione non legge le tue chat e non raccoglie i tuoi dati.",
     "placeholders": {
       "site": {
         "content": "$1",

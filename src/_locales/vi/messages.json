@@ -3,7 +3,7 @@
     "message": "Sao chép và xuất bản chép lời cho YouTube"
   },
   "extDescription": {
-    "message": "Sao chép bản chép lời của video YouTube vào bảng nhớ tạm hoặc xuất thành tệp .txt chỉ với một cú nhấp."
+    "message": "Sao chép bản chép lời của video YouTube, xuất thành tệp .txt hoặc mở trong cuộc trò chuyện AI để tóm tắt."
   },
   "actionCopy": {
     "message": "Sao chép bản chép lời vào bảng nhớ tạm"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Để đính kèm bản chép lời trong $SITE$, tiện ích cần quyền truy cập trang web đó. Tiện ích chỉ dùng quyền này để đính kèm bản chép lời và nhập yêu cầu vào cuộc trò chuyện bạn mở. Tiện ích không đọc các cuộc trò chuyện của bạn, không tự gửi gì và không thu thập hay lưu trữ bất kỳ dữ liệu nào của bạn.",
+    "message": "Để đính kèm bản chép lời trong $SITE$, tiện ích cần quyền truy cập trang web đó. Tiện ích chỉ dùng quyền này trong thẻ trò chuyện mà nó mở cho bạn, để đính kèm tệp bản chép lời và nhập yêu cầu. $SITE$ nhận tệp ngay khi tệp được đính kèm, trước khi bạn gửi tin nhắn. Tiện ích không đọc các cuộc trò chuyện của bạn và không thu thập dữ liệu của bạn.",
     "placeholders": {
       "site": {
         "content": "$1",

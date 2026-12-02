@@ -3,7 +3,7 @@
     "message": "Copierea și exportul transcrierilor pentru YouTube"
   },
   "extDescription": {
-    "message": "Copiază transcrierea unui videoclip YouTube în clipboard sau exportă-o ca fișier .txt cu un singur clic."
+    "message": "Copiază transcrierea unui videoclip YouTube, export-o ca fișier .txt sau deschide-o într-un chat cu IA pentru a o rezuma."
   },
   "actionCopy": {
     "message": "Copiază transcrierea în clipboard"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Pentru a atașa transcrierea în $SITE$, extensia are nevoie de permisiunea de a accesa acel site. O folosește doar pentru a atașa transcrierea și a scrie solicitarea în chatul pe care îl deschizi. Nu îți citește conversațiile, nu trimite nimic singură și nu colectează și nu stochează niciuna dintre datele tale.",
+    "message": "Pentru a atașa transcrierea în $SITE$, extensia are nevoie de permisiunea de a accesa acel site. O folosește doar în fila de chat pe care o deschide pentru tine, pentru a atașa fișierul transcrierii și a scrie solicitarea. $SITE$ primește fișierul imediat ce este atașat, înainte să trimiți mesajul. Extensia nu îți citește conversațiile și nu îți colectează datele.",
     "placeholders": {
       "site": {
         "content": "$1",

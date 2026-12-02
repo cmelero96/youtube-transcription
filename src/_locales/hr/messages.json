@@ -3,7 +3,7 @@
     "message": "Kopiranje i izvoz transkripata za YouTube"
   },
   "extDescription": {
-    "message": "Kopirajte transkript YouTube videozapisa u međuspremnik ili ga jednim klikom izvezite kao .txt datoteku."
+    "message": "Kopirajte transkript YouTube videozapisa, izvezite ga kao .txt datoteku ili ga otvorite u AI chatu radi sažetka."
   },
   "actionCopy": {
     "message": "Kopiraj transkript u međuspremnik"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Da bi priložilo transkript u $SITE$, proširenju je potrebno dopuštenje za pristup toj web-lokaciji. Koristi ga samo za prilaganje transkripta i upisivanje zahtjeva u chat koji otvorite. Ne čita vaše razgovore, ništa ne šalje samo i ne prikuplja niti pohranjuje vaše podatke.",
+    "message": "Da bi priložilo transkript u $SITE$, proširenju je potrebno dopuštenje za pristup toj web-lokaciji. Koristi ga samo na kartici chata koju otvara za vas, da priloži datoteku transkripta i upiše zahtjev. $SITE$ prima datoteku čim se priloži, prije nego što pošaljete poruku. Proširenje ne čita vaše razgovore i ne prikuplja vaše podatke.",
     "placeholders": {
       "site": {
         "content": "$1",

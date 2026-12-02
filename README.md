@@ -10,9 +10,19 @@ The text has one transcript line per line. Chapter titles, when the video has ch
 
 The extension is translated into 44 locales and follows the language of the browser.
 
-## Privacy
+## Privacy and security
 
-The extension reads the transcript from the YouTube page that is open in the tab. It uses no analytics and sends no data anywhere, with one exception that you start yourself: when you choose an AI in "Ask an AI to summarize", the transcript is attached in that AI's chat page. Until it is attached, the transcript is kept in the browser's session storage for that tab; it is deleted after the attachment, when the tab closes, or after 10 minutes.
+- The extension has no server, no analytics and no remote code. It makes no network requests of its own.
+- It reads only the transcript panel of the YouTube video that is open in the tab.
+- **Copy** and **export** keep the text on your computer (clipboard or Downloads folder).
+- **Ask an AI to summarize** is the only feature that gives the transcript to a third party, and only to the AI that you choose:
+  - The extension asks for access to that AI site the first time you choose it, and explains why. Installation asks only for YouTube.
+  - It uses the access only in the new-chat tab that it opens for you, and only on the new-chat page of that AI. It never reads your chats.
+  - The AI site receives the file as soon as it is attached, before you send the message. Review it before you send, like any file you attach yourself.
+  - It never overwrites a draft that is already in the message box, and it never sends the message.
+  - Until the file is attached, the transcript waits in the browser's session memory for that tab. It is deleted after the attachment, after 3 attempts, after 10 minutes, when the tab closes, or when the browser closes.
+- **Prompt injection:** a video transcript is written by whoever made the video. If an AI that you use has tools, memory or access to other accounts, check its answer as you would for any document from the internet.
+- The buttons react only to real clicks and key presses, so a script on the YouTube page cannot use the extension.
 
 ## Development
 

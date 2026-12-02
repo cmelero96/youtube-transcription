@@ -3,7 +3,7 @@
     "message": "Kopiera och exportera transkript för YouTube"
   },
   "extDescription": {
-    "message": "Kopiera transkriptet för en YouTube-video till urklipp eller exportera det som en .txt-fil med ett klick."
+    "message": "Kopiera transkriptet för en YouTube-video, exportera det som en .txt-fil eller öppna det i en AI-chatt för en sammanfattning."
   },
   "actionCopy": {
     "message": "Kopiera transkript till urklipp"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "För att bifoga transkriptet i $SITE$ behöver tillägget behörighet till den webbplatsen. Det använder den bara för att bifoga transkriptet och skriva in frågan i chatten som du öppnar. Det läser inte dina chattar, skickar ingenting på egen hand och samlar inte in eller sparar några av dina uppgifter.",
+    "message": "För att bifoga transkriptet i $SITE$ behöver tillägget behörighet till den webbplatsen. Det använder den bara i chattfliken som det öppnar åt dig, för att bifoga transkriptfilen och skriva in frågan. $SITE$ tar emot filen så snart den bifogas, innan du skickar meddelandet. Tillägget läser inte dina chattar och samlar inte in dina uppgifter.",
     "placeholders": {
       "site": {
         "content": "$1",

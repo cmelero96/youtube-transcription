@@ -3,7 +3,7 @@
     "message": "Copiar e exportar transcrições para YouTube"
   },
   "extDescription": {
-    "message": "Copie a transcrição de um vídeo do YouTube para a área de transferência ou exporte-a como arquivo .txt com um clique."
+    "message": "Copie a transcrição de um vídeo do YouTube, exporte-a como arquivo .txt ou abra-a em um chat de IA para resumi-la."
   },
   "actionCopy": {
     "message": "Copiar transcrição para a área de transferência"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Para anexar a transcrição em $SITE$, a extensão precisa de permissão para acessar esse site. Ela usa essa permissão apenas para anexar a transcrição e escrever o pedido no chat que você abrir. Ela não lê suas conversas, não envia nada por conta própria e não coleta nem armazena nenhum dado seu.",
+    "message": "Para anexar a transcrição em $SITE$, a extensão precisa de permissão para acessar esse site. Ela usa essa permissão apenas na guia de chat que abre para você, para anexar o arquivo da transcrição e escrever o pedido. $SITE$ recebe o arquivo assim que ele é anexado, antes de você enviar a mensagem. A extensão não lê suas conversas e não coleta seus dados.",
     "placeholders": {
       "site": {
         "content": "$1",

@@ -3,7 +3,7 @@
     "message": "Kopyahin at I-export ang Transcript para sa YouTube"
   },
   "extDescription": {
-    "message": "Kopyahin ang transcript ng isang video sa YouTube sa clipboard o i-export ito bilang .txt file sa isang click."
+    "message": "Kopyahin ang transcript ng isang video sa YouTube, i-export ito bilang .txt file, o buksan ito sa AI chat para ibuod."
   },
   "actionCopy": {
     "message": "Kopyahin ang transcript sa clipboard"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Para ma-attach ang transcript sa $SITE$, kailangan ng extension ng pahintulot na i-access ang site na iyon. Ginagamit lang nito ang pahintulot para i-attach ang transcript at i-type ang request sa chat na bubuksan mo. Hindi nito binabasa ang mga chat mo, wala itong ipinapadala nang kusa, at hindi ito nangongolekta o nag-iimbak ng anumang data mo.",
+    "message": "Para ma-attach ang transcript sa $SITE$, kailangan ng extension ng pahintulot na i-access ang site na iyon. Ginagamit lang nito ang pahintulot sa chat tab na binubuksan nito para sa iyo, para i-attach ang transcript file at i-type ang request. Matatanggap ng $SITE$ ang file sa sandaling ma-attach ito, bago mo ipadala ang mensahe. Hindi binabasa ng extension ang mga chat mo at hindi nito kinokolekta ang data mo.",
     "placeholders": {
       "site": {
         "content": "$1",

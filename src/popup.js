@@ -91,9 +91,9 @@ async function run(action, siteId) {
   }
 }
 
+// The items stay disabled until the active tab is known to be a video page.
+setEnabled(false);
 activeTab().then((tab) => {
-  if (!isWatchPage(tab?.url)) {
-    setEnabled(false);
-    setStatus("errorNotVideo");
-  }
+  if (isWatchPage(tab?.url)) setEnabled(true);
+  else setStatus("errorNotVideo");
 });

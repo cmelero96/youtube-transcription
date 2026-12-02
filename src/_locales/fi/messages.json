@@ -3,7 +3,7 @@
     "message": "Transkriptioiden kopiointi ja vienti YouTubeen"
   },
   "extDescription": {
-    "message": "Kopioi YouTube-videon transkriptio leikepöydälle tai vie se .txt-tiedostona yhdellä napsautuksella."
+    "message": "Kopioi YouTube-videon transkriptio, vie se .txt-tiedostona tai avaa se tekoälykeskustelussa tiivistettäväksi."
   },
   "actionCopy": {
     "message": "Kopioi transkriptio leikepöydälle"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Jotta laajennus voi liittää transkription palveluun $SITE$, se tarvitsee luvan käyttää sivustoa. Se käyttää lupaa vain transkription liittämiseen ja pyynnön kirjoittamiseen avaamaasi keskusteluun. Se ei lue keskustelujasi, ei lähetä mitään itse eikä kerää tai tallenna tietojasi.",
+    "message": "Jotta laajennus voi liittää transkription palveluun $SITE$, se tarvitsee luvan käyttää sivustoa. Se käyttää lupaa vain sinulle avaamallaan keskusteluvälilehdellä transkriptiotiedoston liittämiseen ja pyynnön kirjoittamiseen. $SITE$ saa tiedoston heti, kun se liitetään, jo ennen kuin lähetät viestin. Laajennus ei lue keskustelujasi eikä kerää tietojasi.",
     "placeholders": {
       "site": {
         "content": "$1",

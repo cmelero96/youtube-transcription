@@ -1,11 +1,13 @@
-// Runs on the AI chat sites. It does nothing unless the background worker has
-// a transcript waiting for this tab. It never sends the message.
+// Injected by the background worker into the AI chat tab that the extension
+// opened, and only while a transcript waits for that tab. It never sends the
+// message, and it never reads the conversation: it looks only inside the
+// message box area.
 (async () => {
   if (globalThis.yttxAiLoaded) return;
   globalThis.yttxAiLoaded = true;
 
   const site = yttxAiSites.find((s) => s.hosts.includes(location.hostname));
-  if (!site) return;
+  if (!site || !yttxIsNewChatPage(site, location.href)) return;
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -18,19 +20,9 @@
     }
   }
 
-  // The background worker stores the job right after it opens this tab, so
-  // the first request can arrive before the job exists.
-  async function claimJob() {
-    for (let i = 0; i < 8; i++) {
-      const job = await chrome.runtime.sendMessage({ type: "yttx:claim" }).catch(() => null);
-      if (job) return job;
-      await sleep(400);
-    }
-    return null;
-  }
-
   const isVisible = (el) => el.getClientRects().length > 0;
   const findEditor = () => [...document.querySelectorAll(site.editor)].find(isVisible);
+  const editorText = (editor) => ("value" in editor ? editor.value : editor.textContent).trim();
 
   function fillPrompt(editor, text) {
     editor.focus();
@@ -41,19 +33,28 @@
     if ("value" in editor) {
       Object.getOwnPropertyDescriptor(Object.getPrototypeOf(editor), "value").set.call(editor, text);
       editor.dispatchEvent(new Event("input", { bubbles: true }));
-    } else {
-      editor.textContent = text;
     }
   }
 
-  // Prefers the site's own file field, as a click on its "attach" button would
-  // use. Sites without one get the file as a paste into the message box.
-  function attachFile(file, editor) {
+  // The message box area: the form around the editor, or a few levels up when
+  // the site has no form. Attachment chips appear inside it.
+  function composerOf(editor) {
+    const form = editor.closest("form, fieldset");
+    if (form) return form;
+    let node = editor;
+    for (let i = 0; i < 5 && node.parentElement && node.parentElement !== document.body; i++) node = node.parentElement;
+    return node;
+  }
+
+  // Prefers the site's own file field in the message box area, as a click on
+  // its "attach" button would use. Otherwise the file goes in as a paste.
+  function attachFile(file, editor, composer) {
     const transfer = new DataTransfer();
     transfer.items.add(file);
-    const input = [...document.querySelectorAll("input[type='file']")].find(
-      (el) => !el.accept || /text|\.txt|\*\/\*/.test(el.accept)
-    );
+    const accepts = (el) => !el.accept || /text|\.txt|\*\/\*/.test(el.accept);
+    const input =
+      [...composer.querySelectorAll("input[type='file']")].find(accepts) ??
+      [...document.querySelectorAll("input[type='file']")].find(accepts);
     if (input) {
       input.files = transfer.files;
       input.dispatchEvent(new Event("change", { bubbles: true }));
@@ -63,13 +64,12 @@
     editor.dispatchEvent(new ClipboardEvent("paste", { clipboardData: transfer, bubbles: true, cancelable: true }));
   }
 
-  // Sites show an attached file as a chip with its name. When no new copy of
-  // the name appears, the site refused the file, usually because the user must
-  // sign in. Counting, not just searching, ignores the same name in the chat
-  // history of the sidebar.
-  function nameCount(fileName) {
+  // Sites show an attached file as a chip with its name in the message box
+  // area. No chip means the site refused the file, usually because the user
+  // must sign in first.
+  function chipCount(composer, fileName) {
     const stem = fileName.replace(/\.txt$/i, "").slice(0, 12);
-    return document.body.innerText.split(stem).length - 1;
+    return composer.textContent.split(stem).length - 1;
   }
 
   function showNotice(text) {
@@ -82,26 +82,29 @@
     const close = document.createElement("button");
     close.type = "button";
     close.textContent = "×";
-    close.setAttribute("aria-label", "Close");
+    close.setAttribute("aria-label", chrome.i18n.getMessage("permClose"));
     close.addEventListener("click", () => notice.remove());
     notice.append(message, close);
     document.body.append(notice);
   }
 
-  const job = await claimJob();
-  if (!job || job.siteId !== site.id) return;
-
-  // A sign-in page has no message box. The job then stays in place, and this
-  // script tries again when the site loads its chat after the sign-in.
+  // A sign-in page has no message box. The job then stays in place, and the
+  // background worker injects this script again after the sign-in.
   const editor = await waitFor(findEditor, 30000);
   if (!editor) return;
+
+  const job = await chrome.runtime.sendMessage({ type: "yttx:claim" }).catch(() => null);
+  if (!job || job.siteId !== site.id) return;
   await sleep(500);
 
-  fillPrompt(editor, job.prompt);
-  const namesBefore = nameCount(job.fileName);
-  attachFile(new File([job.text], job.fileName, { type: "text/plain" }), editor);
+  // Never overwrite a draft that the user (or the site) already has there.
+  if (!editorText(editor)) fillPrompt(editor, job.prompt);
 
-  if (await waitFor(() => nameCount(job.fileName) > namesBefore, 8000)) {
+  const composer = composerOf(editor);
+  const chipsBefore = chipCount(composer, job.fileName);
+  attachFile(new File([job.text], job.fileName, { type: "text/plain" }), editor, composer);
+
+  if (await waitFor(() => chipCount(composer, job.fileName) > chipsBefore, 8000)) {
     chrome.runtime.sendMessage({ type: "yttx:done" });
   } else {
     showNotice(chrome.i18n.getMessage("aiSignIn"));

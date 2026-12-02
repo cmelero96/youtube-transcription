@@ -3,7 +3,7 @@
     "message": "Transkripcijų kopijavimas ir eksportavimas „YouTube“"
   },
   "extDescription": {
-    "message": "Vienu spustelėjimu nukopijuokite „YouTube“ vaizdo įrašo transkripciją į iškarpinę arba eksportuokite ją kaip .txt failą."
+    "message": "Nukopijuokite „YouTube“ vaizdo įrašo transkripciją, eksportuokite ją kaip .txt failą arba atidarykite DI pokalbyje santraukai."
   },
   "actionCopy": {
     "message": "Kopijuoti transkripciją į iškarpinę"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Kad galėtų pridėti transkripciją $SITE$, plėtiniui reikia leidimo pasiekti šią svetainę. Jis jį naudoja tik transkripcijai pridėti ir užklausai įrašyti jūsų atidarytame pokalbyje. Jis neskaito jūsų pokalbių, nieko pats nesiunčia ir nerenka bei nesaugo jokių jūsų duomenų.",
+    "message": "Kad galėtų pridėti transkripciją $SITE$, plėtiniui reikia leidimo pasiekti šią svetainę. Jis jį naudoja tik jums atidarytame pokalbio skirtuke, kad pridėtų transkripcijos failą ir įrašytų užklausą. $SITE$ gauna failą iškart, kai jis pridedamas, dar prieš išsiunčiant žinutę. Plėtinys neskaito jūsų pokalbių ir nerenka jūsų duomenų.",
     "placeholders": {
       "site": {
         "content": "$1",

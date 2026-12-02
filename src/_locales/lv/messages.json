@@ -3,7 +3,7 @@
     "message": "Transkripciju kopēšana un eksportēšana pakalpojumam YouTube"
   },
   "extDescription": {
-    "message": "Kopējiet YouTube video transkripciju starpliktuvē vai eksportējiet to kā .txt failu ar vienu klikšķi."
+    "message": "Kopējiet YouTube video transkripciju, eksportējiet to kā .txt failu vai atveriet MI tērzēšanā, lai iegūtu kopsavilkumu."
   },
   "actionCopy": {
     "message": "Kopēt transkripciju starpliktuvē"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Lai pievienotu transkripciju pakalpojumā $SITE$, paplašinājumam ir nepieciešama atļauja piekļūt šai vietnei. Tas to izmanto tikai, lai pievienotu transkripciju un ierakstītu pieprasījumu jūsu atvērtajā tērzēšanā. Tas nelasa jūsu tērzēšanas, neko pats nenosūta un nevāc un neglabā jūsu datus.",
+    "message": "Lai pievienotu transkripciju pakalpojumā $SITE$, paplašinājumam ir nepieciešama atļauja piekļūt šai vietnei. Tas to izmanto tikai tērzēšanas cilnē, ko atver jums, lai pievienotu transkripcijas failu un ierakstītu pieprasījumu. $SITE$ saņem failu, tiklīdz tas ir pievienots, vēl pirms ziņojuma nosūtīšanas. Paplašinājums nelasa jūsu tērzēšanas un nevāc jūsu datus.",
     "placeholders": {
       "site": {
         "content": "$1",

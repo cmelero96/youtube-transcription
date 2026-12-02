@@ -3,7 +3,7 @@
     "message": "Átiratok másolása és exportálása YouTube-hoz"
   },
   "extDescription": {
-    "message": "Másold a YouTube-videó átiratát a vágólapra, vagy exportáld .txt fájlként egyetlen kattintással."
+    "message": "Másold egy YouTube-videó átiratát, exportáld .txt fájlként, vagy nyisd meg egy MI-csevegésben az összefoglaláshoz."
   },
   "actionCopy": {
     "message": "Átirat másolása a vágólapra"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Ahhoz, hogy az átiratot csatolja itt: $SITE$, a bővítménynek engedélyre van szüksége a webhely eléréséhez. Csak az átirat csatolására és a kérés beírására használja abban a csevegésben, amelyet megnyitsz. Nem olvassa a csevegéseidet, magától semmit sem küld el, és semmilyen adatodat nem gyűjti vagy tárolja.",
+    "message": "Ahhoz, hogy az átiratot csatolja itt: $SITE$, a bővítménynek engedélyre van szüksége a webhely eléréséhez. Csak abban a csevegőlapon használja, amelyet megnyit neked, az átiratfájl csatolására és a kérés beírására. A(z) $SITE$ a fájlt a csatoláskor azonnal megkapja, még az üzenet elküldése előtt. A bővítmény nem olvassa a csevegéseidet, és nem gyűjti az adataidat.",
     "placeholders": {
       "site": {
         "content": "$1",

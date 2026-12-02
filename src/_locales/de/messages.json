@@ -3,7 +3,7 @@
     "message": "Transkripte kopieren und exportieren für YouTube"
   },
   "extDescription": {
-    "message": "Kopieren Sie das Transkript eines YouTube-Videos mit einem Klick in die Zwischenablage oder exportieren Sie es als .txt-Datei."
+    "message": "Transkript eines YouTube-Videos kopieren, als .txt-Datei exportieren oder in einem KI-Chat zusammenfassen lassen."
   },
   "actionCopy": {
     "message": "Transkript in die Zwischenablage kopieren"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Um das Transkript in $SITE$ anzuhängen, braucht die Erweiterung die Berechtigung, auf diese Website zuzugreifen. Sie nutzt sie nur, um das Transkript anzuhängen und die Anfrage in den Chat einzugeben, den Sie öffnen. Sie liest Ihre Chats nicht, sendet nichts von selbst und erfasst oder speichert keine Ihrer Daten.",
+    "message": "Um das Transkript in $SITE$ anzuhängen, braucht die Erweiterung die Berechtigung, auf diese Website zuzugreifen. Sie nutzt sie nur in dem Chat-Tab, den sie für Sie öffnet, um die Transkriptdatei anzuhängen und die Anfrage einzugeben. $SITE$ erhält die Datei, sobald sie angehängt ist, noch bevor Sie die Nachricht senden. Die Erweiterung liest Ihre Chats nicht und erfasst keine Ihrer Daten.",
     "placeholders": {
       "site": {
         "content": "$1",

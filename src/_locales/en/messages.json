@@ -4,7 +4,7 @@
     "description": "Extension name, shown in the Chrome Web Store and the toolbar. Max 75 characters."
   },
   "extDescription": {
-    "message": "Copy the transcription of a YouTube video to the clipboard, or export it as a .txt file, in one click.",
+    "message": "Copy a YouTube video's transcription, export it as a .txt file, or open it in an AI chat to summarize it.",
     "description": "Extension description for the Chrome Web Store. Max 132 characters."
   },
   "actionCopy": {
@@ -66,7 +66,7 @@
     "description": "Title of the window that asks for access to an AI site. $SITE$ is the AI name."
   },
   "permBody": {
-    "message": "To attach the transcript in $SITE$, the extension needs permission to access that site. It uses this permission only to attach the transcript and type the prompt in the chat that you open. It does not read your chats, sends nothing on its own, and does not collect or store any of your data.",
+    "message": "To attach the transcript in $SITE$, the extension needs permission to access that site. It uses this permission only in the chat tab that it opens for you, to attach the transcript file and type the prompt. $SITE$ receives the file as soon as it is attached, before you send the message. The extension does not read your chats and does not collect your data.",
     "placeholders": {
       "site": {
         "content": "$1",

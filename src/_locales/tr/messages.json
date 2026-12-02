@@ -3,7 +3,7 @@
     "message": "YouTube için Transkript Kopyalama ve Dışa Aktarma"
   },
   "extDescription": {
-    "message": "Bir YouTube videosunun transkriptini tek tıkla panoya kopyalayın veya .txt dosyası olarak dışa aktarın."
+    "message": "YouTube videosunun transkriptini kopyalayın, .txt olarak dışa aktarın veya özetlemek için bir yapay zekâ sohbetinde açın."
   },
   "actionCopy": {
     "message": "Transkripti panoya kopyala"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Transkripti $SITE$ üzerinde eklemek için uzantının bu siteye erişim iznine ihtiyacı var. Bu izni yalnızca transkripti eklemek ve açtığınız sohbete isteği yazmak için kullanır. Sohbetlerinizi okumaz, kendi başına hiçbir şey göndermez ve hiçbir verinizi toplamaz veya saklamaz.",
+    "message": "Transkripti $SITE$ üzerinde eklemek için uzantının bu siteye erişim iznine ihtiyacı var. Bu izni yalnızca sizin için açtığı sohbet sekmesinde, transkript dosyasını eklemek ve isteği yazmak için kullanır. $SITE$ dosyayı eklendiği anda, siz mesajı göndermeden önce alır. Uzantı sohbetlerinizi okumaz ve verilerinizi toplamaz.",
     "placeholders": {
       "site": {
         "content": "$1",

@@ -106,7 +106,7 @@
 
   function fileName() {
     const safe = videoTitle()
-      .replace(/[\\/:*?"<>|\u0000-\u001f]/g, " ")
+      .replace(/[\\/:*?"<>|\u0000-\u001f\u007f‎‏‪-‮⁦-⁩]/g, " ")
       .replace(/\s+/g, " ")
       .replace(/\.+$/, "")
       .slice(0, 150)
@@ -178,7 +178,9 @@
     button.addEventListener("focus", () => button.matches(":focus-visible") && show());
     button.addEventListener("mouseleave", hide);
     button.addEventListener("blur", hide);
-    button.addEventListener("click", () => onClick(button));
+    // isTrusted: only a real click or key press of the user counts. A script
+    // on the page cannot trigger the extension through these buttons.
+    button.addEventListener("click", (event) => event.isTrusted && onClick(button));
     return button;
   }
 
@@ -251,7 +253,8 @@
       item.className = "yttx-menu-item";
       item.setAttribute("role", "menuitem");
       item.textContent = site.name;
-      item.addEventListener("click", () => {
+      item.addEventListener("click", (event) => {
+        if (!event.isTrusted) return;
         closeMenu({ restoreFocus: true });
         runWithFeedback(button, "statusOpeningAi", (text) => askAi(site.id, text));
       });

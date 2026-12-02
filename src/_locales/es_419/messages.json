@@ -3,7 +3,7 @@
     "message": "Copiar y exportar transcripciones para YouTube"
   },
   "extDescription": {
-    "message": "Copia la transcripción de un video de YouTube al portapapeles o expórtala como archivo .txt con un solo clic."
+    "message": "Copia la transcripción de un video de YouTube, expórtala como archivo .txt o ábrela en un chat de IA para resumirla."
   },
   "actionCopy": {
     "message": "Copiar transcripción al portapapeles"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Para adjuntar la transcripción en $SITE$, la extensión necesita permiso para acceder a ese sitio. Solo usa este permiso para adjuntar la transcripción y escribir la petición en el chat que abras. No lee tus chats, no envía nada por su cuenta y no recopila ni guarda ninguno de tus datos.",
+    "message": "Para adjuntar la transcripción en $SITE$, la extensión necesita permiso para acceder a ese sitio. Solo usa este permiso en la pestaña de chat que abre para ti, para adjuntar el archivo de la transcripción y escribir la petición. $SITE$ recibe el archivo en cuanto se adjunta, antes de que envíes el mensaje. La extensión no lee tus chats ni recopila tus datos.",
     "placeholders": {
       "site": {
         "content": "$1",

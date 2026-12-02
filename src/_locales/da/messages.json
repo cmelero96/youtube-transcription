@@ -3,7 +3,7 @@
     "message": "Kopiér og eksportér transskriptioner til YouTube"
   },
   "extDescription": {
-    "message": "Kopiér transskriptionen af en YouTube-video til udklipsholderen, eller eksportér den som en .txt-fil med ét klik."
+    "message": "Kopiér transskriptionen af en YouTube-video, eksportér den som en .txt-fil, eller åbn den i en AI-chat for at få et resumé."
   },
   "actionCopy": {
     "message": "Kopiér transskription til udklipsholderen"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "For at vedhæfte transskriptionen i $SITE$ skal udvidelsen have tilladelse til at bruge det websted. Den bruger kun tilladelsen til at vedhæfte transskriptionen og skrive forespørgslen i den chat, du åbner. Den læser ikke dine chats, sender intet af sig selv og indsamler eller gemmer ingen af dine data.",
+    "message": "For at vedhæfte transskriptionen i $SITE$ skal udvidelsen have tilladelse til at bruge det websted. Den bruger kun tilladelsen i den chatfane, den åbner for dig, til at vedhæfte transskriptionsfilen og skrive forespørgslen. $SITE$ modtager filen, så snart den er vedhæftet, før du sender beskeden. Udvidelsen læser ikke dine chats og indsamler ikke dine data.",
     "placeholders": {
       "site": {
         "content": "$1",

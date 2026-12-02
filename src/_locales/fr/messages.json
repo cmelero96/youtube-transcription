@@ -3,7 +3,7 @@
     "message": "Copier et exporter les transcriptions pour YouTube"
   },
   "extDescription": {
-    "message": "Copiez la transcription d'une vidéo YouTube dans le presse-papiers ou exportez-la en fichier .txt en un clic."
+    "message": "Copiez la transcription d'une vidéo YouTube, exportez-la en fichier .txt ou ouvrez-la dans un chat d'IA pour la résumer."
   },
   "actionCopy": {
     "message": "Copier la transcription dans le presse-papiers"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Pour joindre la transcription dans $SITE$, l'extension a besoin d'une autorisation d'accès à ce site. Elle l'utilise uniquement pour joindre la transcription et saisir la demande dans le chat que vous ouvrez. Elle ne lit pas vos conversations, n'envoie rien d'elle-même et ne collecte ni ne stocke aucune de vos données.",
+    "message": "Pour joindre la transcription dans $SITE$, l'extension a besoin d'une autorisation d'accès à ce site. Elle l'utilise uniquement dans l'onglet de chat qu'elle ouvre pour vous, pour joindre le fichier de la transcription et saisir la demande. $SITE$ reçoit le fichier dès qu'il est joint, avant que vous n'envoyiez le message. L'extension ne lit pas vos conversations et ne collecte pas vos données.",
     "placeholders": {
       "site": {
         "content": "$1",

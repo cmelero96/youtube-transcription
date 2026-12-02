@@ -3,7 +3,7 @@
     "message": "Salin & Eksport Transkrip untuk YouTube"
   },
   "extDescription": {
-    "message": "Salin transkrip video YouTube ke papan keratan atau eksport sebagai fail .txt dengan satu klik."
+    "message": "Salin transkrip video YouTube, eksport sebagai fail .txt atau buka dalam sembang AI untuk meringkaskannya."
   },
   "actionCopy": {
     "message": "Salin transkrip ke papan keratan"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Untuk melampirkan transkrip dalam $SITE$, sambungan memerlukan kebenaran untuk mengakses tapak itu. Ia hanya menggunakan kebenaran ini untuk melampirkan transkrip dan menaip permintaan dalam sembang yang anda buka. Ia tidak membaca sembang anda, tidak menghantar apa-apa sendiri dan tidak mengumpul atau menyimpan sebarang data anda.",
+    "message": "Untuk melampirkan transkrip dalam $SITE$, sambungan memerlukan kebenaran untuk mengakses tapak itu. Ia hanya menggunakan kebenaran ini dalam tab sembang yang dibukanya untuk anda, untuk melampirkan fail transkrip dan menaip permintaan. $SITE$ menerima fail sebaik sahaja ia dilampirkan, sebelum anda menghantar mesej. Sambungan tidak membaca sembang anda dan tidak mengumpul data anda.",
     "placeholders": {
       "site": {
         "content": "$1",

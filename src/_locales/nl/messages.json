@@ -3,7 +3,7 @@
     "message": "Transcripten kopiëren en exporteren voor YouTube"
   },
   "extDescription": {
-    "message": "Kopieer het transcript van een YouTube-video naar het klembord of exporteer het als .txt-bestand met één klik."
+    "message": "Kopieer het transcript van een YouTube-video, exporteer het als .txt-bestand of open het in een AI-chat om het samen te vatten."
   },
   "actionCopy": {
     "message": "Transcript naar klembord kopiëren"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Om het transcript in $SITE$ toe te voegen, heeft de extensie toestemming nodig voor die website. Ze gebruikt die alleen om het transcript toe te voegen en de vraag te typen in de chat die je opent. Ze leest je chats niet, verstuurt niets uit zichzelf en verzamelt of bewaart geen gegevens van je.",
+    "message": "Om het transcript in $SITE$ toe te voegen, heeft de extensie toestemming nodig voor die website. Ze gebruikt die alleen in het chattabblad dat ze voor je opent, om het transcriptbestand toe te voegen en de vraag te typen. $SITE$ ontvangt het bestand zodra het is toegevoegd, nog voordat je het bericht verstuurt. De extensie leest je chats niet en verzamelt je gegevens niet.",
     "placeholders": {
       "site": {
         "content": "$1",

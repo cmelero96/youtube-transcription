@@ -3,7 +3,7 @@
     "message": "Kopírování a export přepisů pro YouTube"
   },
   "extDescription": {
-    "message": "Zkopírujte přepis videa na YouTube do schránky nebo ho jedním kliknutím exportujte jako soubor .txt."
+    "message": "Zkopírujte přepis videa na YouTube, exportujte ho jako soubor .txt nebo ho otevřete v chatu s AI a nechte ho shrnout."
   },
   "actionCopy": {
     "message": "Zkopírovat přepis do schránky"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Aby rozšíření mohlo přiložit přepis v $SITE$, potřebuje oprávnění k přístupu na tento web. Používá ho jen k přiložení přepisu a zadání požadavku do chatu, který otevřete. Nečte vaše chaty, nic samo neodesílá a neshromažďuje ani neukládá žádná vaše data.",
+    "message": "Aby rozšíření mohlo přiložit přepis v $SITE$, potřebuje oprávnění k přístupu na tento web. Používá ho jen na kartě chatu, kterou pro vás otevře, k přiložení souboru s přepisem a zadání požadavku. $SITE$ obdrží soubor hned po přiložení, ještě než zprávu odešlete. Rozšíření nečte vaše chaty a neshromažďuje vaše data.",
     "placeholders": {
       "site": {
         "content": "$1",

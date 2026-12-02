@@ -3,7 +3,7 @@
     "message": "Kopier og eksporter transkripsjoner for YouTube"
   },
   "extDescription": {
-    "message": "Kopier transkripsjonen av en YouTube-video til utklippstavlen, eller eksporter den som en .txt-fil med ett klikk."
+    "message": "Kopier transkripsjonen av en YouTube-video, eksporter den som en .txt-fil, eller åpne den i en KI-chat for et sammendrag."
   },
   "actionCopy": {
     "message": "Kopier transkripsjonen til utklippstavlen"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "For å legge ved transkripsjonen i $SITE$ trenger utvidelsen tillatelse til å bruke det nettstedet. Den bruker bare tillatelsen til å legge ved transkripsjonen og skrive forespørselen i chatten du åpner. Den leser ikke chattene dine, sender ingenting på egen hånd og samler ikke inn eller lagrer noen av dataene dine.",
+    "message": "For å legge ved transkripsjonen i $SITE$ trenger utvidelsen tillatelse til å bruke det nettstedet. Den bruker bare tillatelsen i chattefanen den åpner for deg, til å legge ved transkripsjonsfilen og skrive forespørselen. $SITE$ mottar filen så snart den er lagt ved, før du sender meldingen. Utvidelsen leser ikke chattene dine og samler ikke inn dataene dine.",
     "placeholders": {
       "site": {
         "content": "$1",

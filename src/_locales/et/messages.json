@@ -3,7 +3,7 @@
     "message": "Transkriptsioonide kopeerimine ja eksport YouTube'i jaoks"
   },
   "extDescription": {
-    "message": "Kopeerige YouTube'i video transkriptsioon ühe klõpsuga lõikelauale või eksportige see .txt-failina."
+    "message": "Kopeerige YouTube'i video transkriptsioon, eksportige see .txt-failina või avage see kokkuvõtte saamiseks tehisintellekti vestluses."
   },
   "actionCopy": {
     "message": "Kopeeri transkriptsioon lõikelauale"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Transkriptsiooni lisamiseks teenuses $SITE$ vajab laiendus luba sellele saidile juurde pääseda. Ta kasutab seda ainult transkriptsiooni lisamiseks ja päringu kirjutamiseks teie avatud vestlusesse. Ta ei loe teie vestlusi, ei saada ise midagi ega kogu ega salvesta teie andmeid.",
+    "message": "Transkriptsiooni lisamiseks teenuses $SITE$ vajab laiendus luba sellele saidile juurde pääseda. Ta kasutab seda ainult teie jaoks avatud vestluse vahelehel, et lisada transkriptsioonifail ja kirjutada päring. $SITE$ saab faili kohe pärast lisamist, enne kui sõnumi saadate. Laiendus ei loe teie vestlusi ega kogu teie andmeid.",
     "placeholders": {
       "site": {
         "content": "$1",

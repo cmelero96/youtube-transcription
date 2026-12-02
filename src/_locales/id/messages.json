@@ -3,7 +3,7 @@
     "message": "Salin & Ekspor Transkrip untuk YouTube"
   },
   "extDescription": {
-    "message": "Salin transkrip video YouTube ke papan klip atau ekspor sebagai file .txt dengan sekali klik."
+    "message": "Salin transkrip video YouTube, ekspor sebagai file .txt, atau buka di chat AI untuk meringkasnya."
   },
   "actionCopy": {
     "message": "Salin transkrip ke papan klip"
@@ -51,7 +51,7 @@
     }
   },
   "permBody": {
-    "message": "Untuk melampirkan transkrip di $SITE$, ekstensi memerlukan izin untuk mengakses situs tersebut. Izin ini hanya digunakan untuk melampirkan transkrip dan mengetik permintaan di chat yang Anda buka. Ekstensi tidak membaca chat Anda, tidak mengirim apa pun sendiri, dan tidak mengumpulkan atau menyimpan data Anda.",
+    "message": "Untuk melampirkan transkrip di $SITE$, ekstensi memerlukan izin untuk mengakses situs tersebut. Izin ini hanya digunakan di tab chat yang dibuka ekstensi untuk Anda, untuk melampirkan file transkrip dan mengetik permintaan. $SITE$ menerima file begitu file dilampirkan, sebelum Anda mengirim pesan. Ekstensi tidak membaca chat Anda dan tidak mengumpulkan data Anda.",
     "placeholders": {
       "site": {
         "content": "$1",
