@@ -7,10 +7,14 @@
   const t = (key) => chrome.i18n.getMessage(key);
 
   // YouTube serves two transcript layouts: the "modern" view model one and the
-  // older Polymer one. Both live in an engagement panel whose target id mentions
-  // "transcript", so every selector below lists both variants.
-  const PANEL = 'ytd-engagement-panel-section-list-renderer[target-id*="transcript"]';
+  // older Polymer one, so every selector below lists both variants. Both live
+  // in an engagement panel, usually with a target id that mentions
+  // "transcript" — but on some videos the panel has no target id at all, so a
+  // panel that holds transcript lines counts too.
+  const PANEL = "ytd-engagement-panel-section-list-renderer";
   const SEGMENT = "transcript-segment-view-model, ytd-transcript-segment-renderer";
+  const isTranscriptPanel = (panel) =>
+    (panel.getAttribute("target-id") ?? "").includes("transcript") || Boolean(panel.querySelector(SEGMENT));
   const SEGMENT_TEXT = "span.ytAttributedStringHost, .segment-text";
   const CHAPTER = "timeline-chapter-view-model, ytd-transcript-section-header-renderer";
   const SHOW_TRANSCRIPT_BUTTON = "ytd-video-description-transcript-section-renderer button";
@@ -281,6 +285,7 @@
 
   function decoratePanels() {
     for (const panel of document.querySelectorAll(PANEL)) {
+      if (!isTranscriptPanel(panel)) continue;
       const container = panel.querySelector("ytd-engagement-panel-title-header-renderer #title-container");
       const title = container?.querySelector("#title");
       if (!title || container.querySelector(".yttx-actions")) continue;
