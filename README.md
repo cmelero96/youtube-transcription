@@ -61,6 +61,10 @@ To add a language, add `src/_locales/<locale>/messages.json` with the same keys 
 2. Run `scripts/pack.sh`.
 3. Upload `dist/youtube-transcription-<version>.zip` in the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole).
 
+## Credits
+
+The store screenshots show "Tears of Steel" (CC BY 3.0, Blender Foundation, https://mango.blender.org).
+
 ## License
 
 [MIT](LICENSE). The icons are original work and are covered by the same license.

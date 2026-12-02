@@ -31,10 +31,9 @@ PRIVACY
 
 LANGUAGES
 The extension follows the language of your browser and is available in 44 languages.
-
-Screenshots show "Tears of Steel" (CC BY 3.0, Blender Foundation, mango.blender.org).
-This extension is not affiliated with YouTube, Google, OpenAI, Anthropic, xAI or Perplexity.
 ```
+
+Do not add a "not affiliated with …" line or a list of brand names: the store rejected version 1.0.0 for "keyword spam" because of such a line (reference "Yellow Argon", 2 December 2026). The screenshot credit is in the README.
 
 **Images:**
 - Store icon (128×128): `src/icons/icon128.png`
