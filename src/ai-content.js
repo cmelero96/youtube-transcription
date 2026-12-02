@@ -88,23 +88,59 @@
     document.body.append(notice);
   }
 
+  // Chat sites often replace or restore their message box shortly after the
+  // page loads. Acting on the first box found loses the prompt, so wait until
+  // the same box stays in place for a moment.
+  async function stableEditor(timeoutMs) {
+    const started = Date.now();
+    let last = null;
+    let since = 0;
+    while (Date.now() - started < timeoutMs) {
+      const editor = findEditor();
+      if (editor && editor === last) {
+        if (Date.now() - since >= 800) return editor;
+      } else {
+        last = editor;
+        since = Date.now();
+      }
+      await sleep(200);
+    }
+    return null;
+  }
+
   // A sign-in page has no message box. The job then stays in place, and the
   // background worker injects this script again after the sign-in.
-  const editor = await waitFor(findEditor, 30000);
+  let editor = await stableEditor(30000);
   if (!editor) return;
 
   const job = await chrome.runtime.sendMessage({ type: "yttx:claim" }).catch(() => null);
   if (!job || job.siteId !== site.id) return;
-  await sleep(500);
 
+  const file = new File([job.text], job.fileName, { type: "text/plain" });
   // Never overwrite a draft that the user (or the site) already has there.
-  if (!editorText(editor)) fillPrompt(editor, job.prompt);
-
-  const composer = composerOf(editor);
+  const typePrompt = !editorText(editor);
+  if (typePrompt) fillPrompt(editor, job.prompt);
+  let composer = composerOf(editor);
   const chipsBefore = chipCount(composer, job.fileName);
-  attachFile(new File([job.text], job.fileName, { type: "text/plain" }), editor, composer);
+  attachFile(file, editor, composer);
 
-  if (await waitFor(() => chipCount(composer, job.fileName) > chipsBefore, 8000)) {
+  // Check a few times that the site kept both. When it replaced or emptied the
+  // box in the meantime, type the prompt again, and attach the file again
+  // only when it is gone.
+  let attached = false;
+  for (let check = 0; check < 4; check++) {
+    attached = Boolean(await waitFor(() => chipCount(composerOf(findEditor() ?? editor), job.fileName) > chipsBefore, 2500));
+    const current = findEditor();
+    if (current && current !== editor) {
+      editor = current;
+      composer = composerOf(editor);
+      if (!attached) attachFile(file, editor, composer);
+    }
+    if (typePrompt && current && !editorText(current)) fillPrompt(current, job.prompt);
+    if (attached && (!typePrompt || editorText(findEditor() ?? editor))) break;
+  }
+
+  if (attached) {
     chrome.runtime.sendMessage({ type: "yttx:done" });
   } else {
     showNotice(chrome.i18n.getMessage("aiSignIn"));

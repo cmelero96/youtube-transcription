@@ -12,7 +12,8 @@ globalThis.yttxAiSites ??= [
     url: "https://chatgpt.com/",
     hosts: ["chatgpt.com"],
     paths: ["/"],
-    editor: "#prompt-textarea, #mobile-composer-prompt",
+    // Signed in: a ProseMirror box without an id. Signed out: #prompt-textarea.
+    editor: "#prompt-textarea, #mobile-composer-prompt, div.ProseMirror[contenteditable='true'][role='textbox']",
   },
   {
     id: "claude",
