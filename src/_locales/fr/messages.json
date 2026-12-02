@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Copier et exporter les transcriptions pour YouTube"
+  },
+  "extDescription": {
+    "message": "Copiez la transcription d'une vidéo YouTube dans le presse-papiers ou exportez-la en fichier .txt en un clic."
+  },
+  "actionCopy": {
+    "message": "Copier la transcription dans le presse-papiers"
+  },
+  "actionExport": {
+    "message": "Exporter la transcription en fichier .txt"
+  },
+  "statusLoading": {
+    "message": "Récupération de la transcription…"
+  },
+  "statusCopied": {
+    "message": "Transcription copiée dans le presse-papiers"
+  },
+  "statusExported": {
+    "message": "Transcription exportée"
+  },
+  "errorNoTranscript": {
+    "message": "Cette vidéo n'a pas de transcription."
+  },
+  "errorNotVideo": {
+    "message": "Ouvrez une vidéo YouTube pour utiliser cette extension."
+  },
+  "errorGeneric": {
+    "message": "Une erreur s'est produite. Rechargez la page et réessayez."
+  }
+}

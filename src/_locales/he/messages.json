@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "העתקה וייצוא של תמלילים ל-YouTube"
+  },
+  "extDescription": {
+    "message": "העתיקו את התמליל של סרטון YouTube ללוח או ייצאו אותו כקובץ ⁦.txt⁩ בלחיצה אחת."
+  },
+  "actionCopy": {
+    "message": "העתקת התמליל ללוח"
+  },
+  "actionExport": {
+    "message": "ייצוא התמליל כקובץ ⁦.txt⁩"
+  },
+  "statusLoading": {
+    "message": "התמליל נטען…"
+  },
+  "statusCopied": {
+    "message": "התמליל הועתק ללוח"
+  },
+  "statusExported": {
+    "message": "התמליל יוצא"
+  },
+  "errorNoTranscript": {
+    "message": "לסרטון הזה אין תמליל."
+  },
+  "errorNotVideo": {
+    "message": "יש לפתוח סרטון ב-YouTube כדי להשתמש בתוסף הזה."
+  },
+  "errorGeneric": {
+    "message": "משהו השתבש. יש לטעון מחדש את הדף ולנסות שוב."
+  }
+}

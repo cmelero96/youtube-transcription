@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopyahin at I-export ang Transcript para sa YouTube"
+  },
+  "extDescription": {
+    "message": "Kopyahin ang transcript ng isang video sa YouTube sa clipboard o i-export ito bilang .txt file sa isang click."
+  },
+  "actionCopy": {
+    "message": "Kopyahin ang transcript sa clipboard"
+  },
+  "actionExport": {
+    "message": "I-export ang transcript bilang .txt file"
+  },
+  "statusLoading": {
+    "message": "Kinukuha ang transcript…"
+  },
+  "statusCopied": {
+    "message": "Nakopya ang transcript sa clipboard"
+  },
+  "statusExported": {
+    "message": "Na-export ang transcript"
+  },
+  "errorNoTranscript": {
+    "message": "Walang transcript ang video na ito."
+  },
+  "errorNotVideo": {
+    "message": "Magbukas ng video sa YouTube para magamit ang extension na ito."
+  },
+  "errorGeneric": {
+    "message": "May nangyaring mali. I-reload ang page at subukan ulit."
+  }
+}

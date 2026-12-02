@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "کپی و خروجی گرفتن از رونوشت‌های YouTube"
+  },
+  "extDescription": {
+    "message": "رونوشت ویدیوی YouTube را با یک کلیک در بریده‌دان کپی کنید یا به‌صورت فایل ⁦.txt⁩ خروجی بگیرید."
+  },
+  "actionCopy": {
+    "message": "کپی رونوشت در بریده‌دان"
+  },
+  "actionExport": {
+    "message": "خروجی رونوشت به‌صورت فایل ⁦.txt⁩"
+  },
+  "statusLoading": {
+    "message": "در حال دریافت رونوشت…"
+  },
+  "statusCopied": {
+    "message": "رونوشت در بریده‌دان کپی شد"
+  },
+  "statusExported": {
+    "message": "از رونوشت خروجی گرفته شد"
+  },
+  "errorNoTranscript": {
+    "message": "این ویدیو رونوشت ندارد."
+  },
+  "errorNotVideo": {
+    "message": "برای استفاده از این افزونه، یک ویدیوی YouTube را باز کنید."
+  },
+  "errorGeneric": {
+    "message": "مشکلی پیش آمد. صفحه را دوباره بارگیری کنید و دوباره امتحان کنید."
+  }
+}

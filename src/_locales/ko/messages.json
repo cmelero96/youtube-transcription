@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "YouTube 스크립트 복사 및 내보내기"
+  },
+  "extDescription": {
+    "message": "YouTube 동영상의 스크립트를 클릭 한 번으로 클립보드에 복사하거나 .txt 파일로 내보냅니다."
+  },
+  "actionCopy": {
+    "message": "스크립트를 클립보드에 복사"
+  },
+  "actionExport": {
+    "message": "스크립트를 .txt 파일로 내보내기"
+  },
+  "statusLoading": {
+    "message": "스크립트를 가져오는 중…"
+  },
+  "statusCopied": {
+    "message": "스크립트를 클립보드에 복사했습니다"
+  },
+  "statusExported": {
+    "message": "스크립트를 내보냈습니다"
+  },
+  "errorNoTranscript": {
+    "message": "이 동영상에는 스크립트가 없습니다."
+  },
+  "errorNotVideo": {
+    "message": "이 확장 프로그램을 사용하려면 YouTube 동영상을 여세요."
+  },
+  "errorGeneric": {
+    "message": "문제가 발생했습니다. 페이지를 새로고침한 후 다시 시도하세요."
+  }
+}

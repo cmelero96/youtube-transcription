@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "YouTube 文字起こしのコピーとエクスポート"
+  },
+  "extDescription": {
+    "message": "YouTube 動画の文字起こしをワンクリックでクリップボードにコピー、または .txt ファイルとしてエクスポートします。"
+  },
+  "actionCopy": {
+    "message": "文字起こしをクリップボードにコピー"
+  },
+  "actionExport": {
+    "message": "文字起こしを .txt ファイルとしてエクスポート"
+  },
+  "statusLoading": {
+    "message": "文字起こしを取得しています…"
+  },
+  "statusCopied": {
+    "message": "文字起こしをクリップボードにコピーしました"
+  },
+  "statusExported": {
+    "message": "文字起こしをエクスポートしました"
+  },
+  "errorNoTranscript": {
+    "message": "この動画には文字起こしがありません。"
+  },
+  "errorNotVideo": {
+    "message": "この拡張機能を使うには YouTube の動画を開いてください。"
+  },
+  "errorGeneric": {
+    "message": "問題が発生しました。ページを再読み込みしてもう一度お試しください。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Salin & Eksport Transkrip untuk YouTube"
+  },
+  "extDescription": {
+    "message": "Salin transkrip video YouTube ke papan keratan atau eksport sebagai fail .txt dengan satu klik."
+  },
+  "actionCopy": {
+    "message": "Salin transkrip ke papan keratan"
+  },
+  "actionExport": {
+    "message": "Eksport transkrip sebagai fail .txt"
+  },
+  "statusLoading": {
+    "message": "Mendapatkan transkrip…"
+  },
+  "statusCopied": {
+    "message": "Transkrip disalin ke papan keratan"
+  },
+  "statusExported": {
+    "message": "Transkrip dieksport"
+  },
+  "errorNoTranscript": {
+    "message": "Video ini tiada transkrip."
+  },
+  "errorNotVideo": {
+    "message": "Buka video YouTube untuk menggunakan sambungan ini."
+  },
+  "errorGeneric": {
+    "message": "Berlaku ralat. Muat semula halaman dan cuba lagi."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "extName": {
+    "message": "Transcript Copy & Export for YouTube",
+    "description": "Extension name, shown in the Chrome Web Store and the toolbar. Max 75 characters."
+  },
+  "extDescription": {
+    "message": "Copy the transcription of a YouTube video to the clipboard, or export it as a .txt file, in one click.",
+    "description": "Extension description for the Chrome Web Store. Max 132 characters."
+  },
+  "actionCopy": {
+    "message": "Copy transcription to clipboard",
+    "description": "Popup menu item and tooltip of the copy button in the transcript panel."
+  },
+  "actionExport": {
+    "message": "Export transcription as .txt file",
+    "description": "Popup menu item and tooltip of the export button in the transcript panel."
+  },
+  "statusLoading": {
+    "message": "Getting the transcription…",
+    "description": "Shown in the popup while the transcript loads."
+  },
+  "statusCopied": {
+    "message": "Transcription copied to clipboard",
+    "description": "Shown after the transcript is copied."
+  },
+  "statusExported": {
+    "message": "Transcription exported",
+    "description": "Shown after the .txt file is downloaded."
+  },
+  "errorNoTranscript": {
+    "message": "This video has no transcription.",
+    "description": "The current video has no transcript."
+  },
+  "errorNotVideo": {
+    "message": "Open a YouTube video to use this extension.",
+    "description": "The active tab is not a YouTube video page."
+  },
+  "errorGeneric": {
+    "message": "Something went wrong. Reload the page and try again.",
+    "description": "Unexpected error."
+  }
+}

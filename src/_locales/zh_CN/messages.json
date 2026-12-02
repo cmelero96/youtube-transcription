@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "YouTube 转写文稿复制与导出"
+  },
+  "extDescription": {
+    "message": "一键将 YouTube 视频的转写文稿复制到剪贴板，或导出为 .txt 文件。"
+  },
+  "actionCopy": {
+    "message": "将转写文稿复制到剪贴板"
+  },
+  "actionExport": {
+    "message": "将转写文稿导出为 .txt 文件"
+  },
+  "statusLoading": {
+    "message": "正在获取转写文稿…"
+  },
+  "statusCopied": {
+    "message": "已将转写文稿复制到剪贴板"
+  },
+  "statusExported": {
+    "message": "已导出转写文稿"
+  },
+  "errorNoTranscript": {
+    "message": "此视频没有转写文稿。"
+  },
+  "errorNotVideo": {
+    "message": "请打开一个 YouTube 视频以使用此扩展程序。"
+  },
+  "errorGeneric": {
+    "message": "出了点问题。请重新加载页面后重试。"
+  }
+}

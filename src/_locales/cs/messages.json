@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopírování a export přepisů pro YouTube"
+  },
+  "extDescription": {
+    "message": "Zkopírujte přepis videa na YouTube do schránky nebo ho jedním kliknutím exportujte jako soubor .txt."
+  },
+  "actionCopy": {
+    "message": "Zkopírovat přepis do schránky"
+  },
+  "actionExport": {
+    "message": "Exportovat přepis jako soubor .txt"
+  },
+  "statusLoading": {
+    "message": "Načítání přepisu…"
+  },
+  "statusCopied": {
+    "message": "Přepis byl zkopírován do schránky"
+  },
+  "statusExported": {
+    "message": "Přepis byl exportován"
+  },
+  "errorNoTranscript": {
+    "message": "Toto video nemá přepis."
+  },
+  "errorNotVideo": {
+    "message": "Chcete-li použít toto rozšíření, otevřete video na YouTube."
+  },
+  "errorGeneric": {
+    "message": "Něco se pokazilo. Načtěte stránku znovu a zkuste to znovu."
+  }
+}

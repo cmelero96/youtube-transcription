@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopiranje i izvoz transkripata za YouTube"
+  },
+  "extDescription": {
+    "message": "Kopirajte transkript YouTube videozapisa u međuspremnik ili ga jednim klikom izvezite kao .txt datoteku."
+  },
+  "actionCopy": {
+    "message": "Kopiraj transkript u međuspremnik"
+  },
+  "actionExport": {
+    "message": "Izvezi transkript kao .txt datoteku"
+  },
+  "statusLoading": {
+    "message": "Dohvaćanje transkripta…"
+  },
+  "statusCopied": {
+    "message": "Transkript je kopiran u međuspremnik"
+  },
+  "statusExported": {
+    "message": "Transkript je izvezen"
+  },
+  "errorNoTranscript": {
+    "message": "Ovaj videozapis nema transkript."
+  },
+  "errorNotVideo": {
+    "message": "Otvorite YouTube videozapis da biste koristili ovo proširenje."
+  },
+  "errorGeneric": {
+    "message": "Došlo je do pogreške. Ponovno učitajte stranicu i pokušajte ponovo."
+  }
+}

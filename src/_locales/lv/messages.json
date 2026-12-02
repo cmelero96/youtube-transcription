@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Transkripciju kopēšana un eksportēšana pakalpojumam YouTube"
+  },
+  "extDescription": {
+    "message": "Kopējiet YouTube video transkripciju starpliktuvē vai eksportējiet to kā .txt failu ar vienu klikšķi."
+  },
+  "actionCopy": {
+    "message": "Kopēt transkripciju starpliktuvē"
+  },
+  "actionExport": {
+    "message": "Eksportēt transkripciju kā .txt failu"
+  },
+  "statusLoading": {
+    "message": "Notiek transkripcijas ielāde…"
+  },
+  "statusCopied": {
+    "message": "Transkripcija nokopēta starpliktuvē"
+  },
+  "statusExported": {
+    "message": "Transkripcija eksportēta"
+  },
+  "errorNoTranscript": {
+    "message": "Šim video nav transkripcijas."
+  },
+  "errorNotVideo": {
+    "message": "Lai izmantotu šo paplašinājumu, atveriet YouTube video."
+  },
+  "errorGeneric": {
+    "message": "Radās kļūda. Pārlādējiet lapu un mēģiniet vēlreiz."
+  }
+}

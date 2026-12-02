@@ -1,0 +1,77 @@
+/* Puts the buttons on the same line as the "Transcript" title. The other
+   children of the title container (subtitle, badges) keep their own line. */
+.yttx-title-row {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 4px;
+}
+
+.yttx-title-row > :not(#title):not(.yttx-actions) {
+  flex-basis: 100%;
+}
+
+.yttx-actions {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Matches YouTube's icon-only "text" buttons, e.g. the Close button of the same
+   header. The colors come from YouTube's theme variables, so the buttons follow
+   the light and dark themes. */
+.yttx-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--yt-sys-color-baseline--text-primary, var(--yt-spec-text-primary, #0f0f0f));
+  cursor: pointer;
+}
+
+.yttx-button:hover {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+.yttx-button:active {
+  background: color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.yttx-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+.yttx-button svg {
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+}
+
+/* Tooltip styled like YouTube's own. It is a custom element and not the title
+   attribute, because it shows at once and can also show the result of a click. */
+.yttx-tooltip {
+  position: fixed;
+  z-index: 2300;
+  padding: 8px;
+  border-radius: 4px;
+  background: rgba(97, 97, 97, 0.92);
+  color: #fff;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.1s ease-in;
+}
+
+.yttx-tooltip.yttx-visible {
+  opacity: 1;
+}

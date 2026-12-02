@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Átiratok másolása és exportálása YouTube-hoz"
+  },
+  "extDescription": {
+    "message": "Másold a YouTube-videó átiratát a vágólapra, vagy exportáld .txt fájlként egyetlen kattintással."
+  },
+  "actionCopy": {
+    "message": "Átirat másolása a vágólapra"
+  },
+  "actionExport": {
+    "message": "Átirat exportálása .txt fájlként"
+  },
+  "statusLoading": {
+    "message": "Átirat lekérése…"
+  },
+  "statusCopied": {
+    "message": "Az átirat a vágólapra került"
+  },
+  "statusExported": {
+    "message": "Az átirat exportálva"
+  },
+  "errorNoTranscript": {
+    "message": "Ehhez a videóhoz nincs átirat."
+  },
+  "errorNotVideo": {
+    "message": "A bővítmény használatához nyiss meg egy YouTube-videót."
+  },
+  "errorGeneric": {
+    "message": "Hiba történt. Töltsd újra az oldalt, és próbáld újra."
+  }
+}

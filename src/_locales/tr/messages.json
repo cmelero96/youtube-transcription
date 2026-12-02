@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "YouTube için Transkript Kopyalama ve Dışa Aktarma"
+  },
+  "extDescription": {
+    "message": "Bir YouTube videosunun transkriptini tek tıkla panoya kopyalayın veya .txt dosyası olarak dışa aktarın."
+  },
+  "actionCopy": {
+    "message": "Transkripti panoya kopyala"
+  },
+  "actionExport": {
+    "message": "Transkripti .txt dosyası olarak dışa aktar"
+  },
+  "statusLoading": {
+    "message": "Transkript alınıyor…"
+  },
+  "statusCopied": {
+    "message": "Transkript panoya kopyalandı"
+  },
+  "statusExported": {
+    "message": "Transkript dışa aktarıldı"
+  },
+  "errorNoTranscript": {
+    "message": "Bu videonun transkripti yok."
+  },
+  "errorNotVideo": {
+    "message": "Bu uzantıyı kullanmak için bir YouTube videosu açın."
+  },
+  "errorGeneric": {
+    "message": "Bir sorun oluştu. Sayfayı yenileyip tekrar deneyin."
+  }
+}

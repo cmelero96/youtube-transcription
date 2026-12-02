@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopiranje in izvoz prepisov za YouTube"
+  },
+  "extDescription": {
+    "message": "Z enim klikom kopirajte prepis videoposnetka v YouTubu v odložišče ali ga izvozite kot datoteko .txt."
+  },
+  "actionCopy": {
+    "message": "Kopiraj prepis v odložišče"
+  },
+  "actionExport": {
+    "message": "Izvozi prepis kot datoteko .txt"
+  },
+  "statusLoading": {
+    "message": "Pridobivanje prepisa …"
+  },
+  "statusCopied": {
+    "message": "Prepis je kopiran v odložišče"
+  },
+  "statusExported": {
+    "message": "Prepis je izvožen"
+  },
+  "errorNoTranscript": {
+    "message": "Ta videoposnetek nima prepisa."
+  },
+  "errorNotVideo": {
+    "message": "Če želite uporabiti to razširitev, odprite videoposnetek v YouTubu."
+  },
+  "errorGeneric": {
+    "message": "Prišlo je do napake. Znova naložite stran in poskusite znova."
+  }
+}

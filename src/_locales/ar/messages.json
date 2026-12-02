@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "نسخ النصوص وتصديرها لـ YouTube"
+  },
+  "extDescription": {
+    "message": "انسخ نص فيديو YouTube إلى الحافظة أو صدّره كملف ⁦.txt⁩ بنقرة واحدة."
+  },
+  "actionCopy": {
+    "message": "نسخ النص إلى الحافظة"
+  },
+  "actionExport": {
+    "message": "تصدير النص كملف ⁦.txt⁩"
+  },
+  "statusLoading": {
+    "message": "جارٍ جلب النص…"
+  },
+  "statusCopied": {
+    "message": "تم نسخ النص إلى الحافظة"
+  },
+  "statusExported": {
+    "message": "تم تصدير النص"
+  },
+  "errorNoTranscript": {
+    "message": "لا يتوفر نص لهذا الفيديو."
+  },
+  "errorNotVideo": {
+    "message": "افتح فيديو على YouTube لاستخدام هذه الإضافة."
+  },
+  "errorGeneric": {
+    "message": "حدث خطأ ما. أعد تحميل الصفحة وحاول مرة أخرى."
+  }
+}

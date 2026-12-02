@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Transkripcijų kopijavimas ir eksportavimas „YouTube“"
+  },
+  "extDescription": {
+    "message": "Vienu spustelėjimu nukopijuokite „YouTube“ vaizdo įrašo transkripciją į iškarpinę arba eksportuokite ją kaip .txt failą."
+  },
+  "actionCopy": {
+    "message": "Kopijuoti transkripciją į iškarpinę"
+  },
+  "actionExport": {
+    "message": "Eksportuoti transkripciją kaip .txt failą"
+  },
+  "statusLoading": {
+    "message": "Gaunama transkripcija…"
+  },
+  "statusCopied": {
+    "message": "Transkripcija nukopijuota į iškarpinę"
+  },
+  "statusExported": {
+    "message": "Transkripcija eksportuota"
+  },
+  "errorNoTranscript": {
+    "message": "Šis vaizdo įrašas neturi transkripcijos."
+  },
+  "errorNotVideo": {
+    "message": "Atidarykite „YouTube“ vaizdo įrašą, kad galėtumėte naudoti šį plėtinį."
+  },
+  "errorGeneric": {
+    "message": "Kažkas nepavyko. Įkelkite puslapį iš naujo ir bandykite dar kartą."
+  }
+}

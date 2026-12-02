@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Salin & Ekspor Transkrip untuk YouTube"
+  },
+  "extDescription": {
+    "message": "Salin transkrip video YouTube ke papan klip atau ekspor sebagai file .txt dengan sekali klik."
+  },
+  "actionCopy": {
+    "message": "Salin transkrip ke papan klip"
+  },
+  "actionExport": {
+    "message": "Ekspor transkrip sebagai file .txt"
+  },
+  "statusLoading": {
+    "message": "Mengambil transkrip…"
+  },
+  "statusCopied": {
+    "message": "Transkrip disalin ke papan klip"
+  },
+  "statusExported": {
+    "message": "Transkrip diekspor"
+  },
+  "errorNoTranscript": {
+    "message": "Video ini tidak memiliki transkrip."
+  },
+  "errorNotVideo": {
+    "message": "Buka video YouTube untuk menggunakan ekstensi ini."
+  },
+  "errorGeneric": {
+    "message": "Terjadi kesalahan. Muat ulang halaman dan coba lagi."
+  }
+}

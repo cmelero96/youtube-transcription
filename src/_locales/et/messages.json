@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Transkriptsioonide kopeerimine ja eksport YouTube'i jaoks"
+  },
+  "extDescription": {
+    "message": "Kopeerige YouTube'i video transkriptsioon ühe klõpsuga lõikelauale või eksportige see .txt-failina."
+  },
+  "actionCopy": {
+    "message": "Kopeeri transkriptsioon lõikelauale"
+  },
+  "actionExport": {
+    "message": "Ekspordi transkriptsioon .txt-failina"
+  },
+  "statusLoading": {
+    "message": "Transkriptsiooni toomine…"
+  },
+  "statusCopied": {
+    "message": "Transkriptsioon kopeeriti lõikelauale"
+  },
+  "statusExported": {
+    "message": "Transkriptsioon eksporditi"
+  },
+  "errorNoTranscript": {
+    "message": "Sellel videol pole transkriptsiooni."
+  },
+  "errorNotVideo": {
+    "message": "Selle laienduse kasutamiseks avage YouTube'i video."
+  },
+  "errorGeneric": {
+    "message": "Midagi läks valesti. Laadige leht uuesti ja proovige uuesti."
+  }
+}

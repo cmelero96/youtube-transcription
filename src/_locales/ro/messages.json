@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Copierea și exportul transcrierilor pentru YouTube"
+  },
+  "extDescription": {
+    "message": "Copiază transcrierea unui videoclip YouTube în clipboard sau exportă-o ca fișier .txt cu un singur clic."
+  },
+  "actionCopy": {
+    "message": "Copiază transcrierea în clipboard"
+  },
+  "actionExport": {
+    "message": "Exportă transcrierea ca fișier .txt"
+  },
+  "statusLoading": {
+    "message": "Se obține transcrierea…"
+  },
+  "statusCopied": {
+    "message": "Transcrierea a fost copiată în clipboard"
+  },
+  "statusExported": {
+    "message": "Transcrierea a fost exportată"
+  },
+  "errorNoTranscript": {
+    "message": "Acest videoclip nu are transcriere."
+  },
+  "errorNotVideo": {
+    "message": "Deschide un videoclip YouTube pentru a folosi această extensie."
+  },
+  "errorGeneric": {
+    "message": "A apărut o eroare. Reîncarcă pagina și încearcă din nou."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Sao chép và xuất bản chép lời cho YouTube"
+  },
+  "extDescription": {
+    "message": "Sao chép bản chép lời của video YouTube vào bảng nhớ tạm hoặc xuất thành tệp .txt chỉ với một cú nhấp."
+  },
+  "actionCopy": {
+    "message": "Sao chép bản chép lời vào bảng nhớ tạm"
+  },
+  "actionExport": {
+    "message": "Xuất bản chép lời thành tệp .txt"
+  },
+  "statusLoading": {
+    "message": "Đang lấy bản chép lời…"
+  },
+  "statusCopied": {
+    "message": "Đã sao chép bản chép lời vào bảng nhớ tạm"
+  },
+  "statusExported": {
+    "message": "Đã xuất bản chép lời"
+  },
+  "errorNoTranscript": {
+    "message": "Video này không có bản chép lời."
+  },
+  "errorNotVideo": {
+    "message": "Hãy mở một video YouTube để dùng tiện ích này."
+  },
+  "errorGeneric": {
+    "message": "Đã xảy ra lỗi. Hãy tải lại trang và thử lại."
+  }
+}

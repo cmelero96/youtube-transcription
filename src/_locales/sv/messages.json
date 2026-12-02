@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopiera och exportera transkript för YouTube"
+  },
+  "extDescription": {
+    "message": "Kopiera transkriptet för en YouTube-video till urklipp eller exportera det som en .txt-fil med ett klick."
+  },
+  "actionCopy": {
+    "message": "Kopiera transkript till urklipp"
+  },
+  "actionExport": {
+    "message": "Exportera transkript som .txt-fil"
+  },
+  "statusLoading": {
+    "message": "Hämtar transkript…"
+  },
+  "statusCopied": {
+    "message": "Transkriptet har kopierats till urklipp"
+  },
+  "statusExported": {
+    "message": "Transkriptet har exporterats"
+  },
+  "errorNoTranscript": {
+    "message": "Den här videon har inget transkript."
+  },
+  "errorNotVideo": {
+    "message": "Öppna en YouTube-video för att använda det här tillägget."
+  },
+  "errorGeneric": {
+    "message": "Något gick fel. Läs in sidan igen och försök på nytt."
+  }
+}

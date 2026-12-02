@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "YouTube 轉錄稿複製與匯出"
+  },
+  "extDescription": {
+    "message": "一鍵將 YouTube 影片的轉錄稿複製到剪貼簿，或匯出為 .txt 檔案。"
+  },
+  "actionCopy": {
+    "message": "將轉錄稿複製到剪貼簿"
+  },
+  "actionExport": {
+    "message": "將轉錄稿匯出為 .txt 檔案"
+  },
+  "statusLoading": {
+    "message": "正在取得轉錄稿…"
+  },
+  "statusCopied": {
+    "message": "已將轉錄稿複製到剪貼簿"
+  },
+  "statusExported": {
+    "message": "已匯出轉錄稿"
+  },
+  "errorNoTranscript": {
+    "message": "這部影片沒有轉錄稿。"
+  },
+  "errorNotVideo": {
+    "message": "請開啟 YouTube 影片以使用這個擴充功能。"
+  },
+  "errorGeneric": {
+    "message": "發生錯誤。請重新載入頁面後再試一次。"
+  }
+}

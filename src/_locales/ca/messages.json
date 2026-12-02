@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Copiar i exportar transcripcions per a YouTube"
+  },
+  "extDescription": {
+    "message": "Copia la transcripció d'un vídeo de YouTube al porta-retalls o exporta-la com a fitxer .txt amb un sol clic."
+  },
+  "actionCopy": {
+    "message": "Copia la transcripció al porta-retalls"
+  },
+  "actionExport": {
+    "message": "Exporta la transcripció com a fitxer .txt"
+  },
+  "statusLoading": {
+    "message": "S'està obtenint la transcripció…"
+  },
+  "statusCopied": {
+    "message": "Transcripció copiada al porta-retalls"
+  },
+  "statusExported": {
+    "message": "Transcripció exportada"
+  },
+  "errorNoTranscript": {
+    "message": "Aquest vídeo no té transcripció."
+  },
+  "errorNotVideo": {
+    "message": "Obre un vídeo de YouTube per utilitzar aquesta extensió."
+  },
+  "errorGeneric": {
+    "message": "S'ha produït un error. Torna a carregar la pàgina i torna-ho a provar."
+  }
+}

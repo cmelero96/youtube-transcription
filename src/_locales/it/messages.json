@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Copia ed esporta trascrizioni per YouTube"
+  },
+  "extDescription": {
+    "message": "Copia la trascrizione di un video di YouTube negli appunti o esportala come file .txt con un clic."
+  },
+  "actionCopy": {
+    "message": "Copia la trascrizione negli appunti"
+  },
+  "actionExport": {
+    "message": "Esporta la trascrizione come file .txt"
+  },
+  "statusLoading": {
+    "message": "Recupero della trascrizione…"
+  },
+  "statusCopied": {
+    "message": "Trascrizione copiata negli appunti"
+  },
+  "statusExported": {
+    "message": "Trascrizione esportata"
+  },
+  "errorNoTranscript": {
+    "message": "Questo video non ha una trascrizione."
+  },
+  "errorNotVideo": {
+    "message": "Apri un video di YouTube per usare questa estensione."
+  },
+  "errorGeneric": {
+    "message": "Si è verificato un errore. Ricarica la pagina e riprova."
+  }
+}

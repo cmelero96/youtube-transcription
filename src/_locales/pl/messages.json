@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopiowanie i eksport transkrypcji dla YouTube"
+  },
+  "extDescription": {
+    "message": "Skopiuj transkrypcję filmu z YouTube do schowka lub wyeksportuj ją jako plik .txt jednym kliknięciem."
+  },
+  "actionCopy": {
+    "message": "Kopiuj transkrypcję do schowka"
+  },
+  "actionExport": {
+    "message": "Eksportuj transkrypcję jako plik .txt"
+  },
+  "statusLoading": {
+    "message": "Pobieranie transkrypcji…"
+  },
+  "statusCopied": {
+    "message": "Skopiowano transkrypcję do schowka"
+  },
+  "statusExported": {
+    "message": "Wyeksportowano transkrypcję"
+  },
+  "errorNoTranscript": {
+    "message": "Ten film nie ma transkrypcji."
+  },
+  "errorNotVideo": {
+    "message": "Otwórz film w YouTube, aby użyć tego rozszerzenia."
+  },
+  "errorGeneric": {
+    "message": "Coś poszło nie tak. Odśwież stronę i spróbuj ponownie."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Kopiér og eksportér transskriptioner til YouTube"
+  },
+  "extDescription": {
+    "message": "Kopiér transskriptionen af en YouTube-video til udklipsholderen, eller eksportér den som en .txt-fil med ét klik."
+  },
+  "actionCopy": {
+    "message": "Kopiér transskription til udklipsholderen"
+  },
+  "actionExport": {
+    "message": "Eksportér transskription som .txt-fil"
+  },
+  "statusLoading": {
+    "message": "Henter transskription…"
+  },
+  "statusCopied": {
+    "message": "Transskriptionen er kopieret til udklipsholderen"
+  },
+  "statusExported": {
+    "message": "Transskriptionen er eksporteret"
+  },
+  "errorNoTranscript": {
+    "message": "Denne video har ingen transskription."
+  },
+  "errorNotVideo": {
+    "message": "Åbn en YouTube-video for at bruge denne udvidelse."
+  },
+  "errorGeneric": {
+    "message": "Noget gik galt. Genindlæs siden, og prøv igen."
+  }
+}

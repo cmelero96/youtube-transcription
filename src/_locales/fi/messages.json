@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Transkriptioiden kopiointi ja vienti YouTubeen"
+  },
+  "extDescription": {
+    "message": "Kopioi YouTube-videon transkriptio leikepöydälle tai vie se .txt-tiedostona yhdellä napsautuksella."
+  },
+  "actionCopy": {
+    "message": "Kopioi transkriptio leikepöydälle"
+  },
+  "actionExport": {
+    "message": "Vie transkriptio .txt-tiedostona"
+  },
+  "statusLoading": {
+    "message": "Haetaan transkriptiota…"
+  },
+  "statusCopied": {
+    "message": "Transkriptio kopioitiin leikepöydälle"
+  },
+  "statusExported": {
+    "message": "Transkriptio vietiin"
+  },
+  "errorNoTranscript": {
+    "message": "Tällä videolla ei ole transkriptiota."
+  },
+  "errorNotVideo": {
+    "message": "Avaa YouTube-video, jotta voit käyttää tätä laajennusta."
+  },
+  "errorGeneric": {
+    "message": "Jokin meni vikaan. Lataa sivu uudelleen ja yritä uudestaan."
+  }
+}

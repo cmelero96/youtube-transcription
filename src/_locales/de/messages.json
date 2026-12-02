@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Transkripte kopieren und exportieren für YouTube"
+  },
+  "extDescription": {
+    "message": "Kopieren Sie das Transkript eines YouTube-Videos mit einem Klick in die Zwischenablage oder exportieren Sie es als .txt-Datei."
+  },
+  "actionCopy": {
+    "message": "Transkript in die Zwischenablage kopieren"
+  },
+  "actionExport": {
+    "message": "Transkript als .txt-Datei exportieren"
+  },
+  "statusLoading": {
+    "message": "Transkript wird geladen…"
+  },
+  "statusCopied": {
+    "message": "Transkript in die Zwischenablage kopiert"
+  },
+  "statusExported": {
+    "message": "Transkript exportiert"
+  },
+  "errorNoTranscript": {
+    "message": "Für dieses Video gibt es kein Transkript."
+  },
+  "errorNotVideo": {
+    "message": "Öffnen Sie ein YouTube-Video, um diese Erweiterung zu verwenden."
+  },
+  "errorGeneric": {
+    "message": "Etwas ist schiefgelaufen. Laden Sie die Seite neu und versuchen Sie es erneut."
+  }
+}

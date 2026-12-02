@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Transcripten kopiëren en exporteren voor YouTube"
+  },
+  "extDescription": {
+    "message": "Kopieer het transcript van een YouTube-video naar het klembord of exporteer het als .txt-bestand met één klik."
+  },
+  "actionCopy": {
+    "message": "Transcript naar klembord kopiëren"
+  },
+  "actionExport": {
+    "message": "Transcript exporteren als .txt-bestand"
+  },
+  "statusLoading": {
+    "message": "Transcript ophalen…"
+  },
+  "statusCopied": {
+    "message": "Transcript naar klembord gekopieerd"
+  },
+  "statusExported": {
+    "message": "Transcript geëxporteerd"
+  },
+  "errorNoTranscript": {
+    "message": "Deze video heeft geen transcript."
+  },
+  "errorNotVideo": {
+    "message": "Open een YouTube-video om deze extensie te gebruiken."
+  },
+  "errorGeneric": {
+    "message": "Er is iets misgegaan. Laad de pagina opnieuw en probeer het nog eens."
+  }
+}
