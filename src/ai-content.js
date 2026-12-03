@@ -68,7 +68,7 @@
   // area. No chip means the site refused the file, usually because the user
   // must sign in first.
   function chipCount(composer, fileName) {
-    const stem = fileName.replace(/\.txt$/i, "").slice(0, 12);
+    const stem = fileName.replace(/\.txt$/i, "").slice(0, 40);
     return composer.textContent.split(stem).length - 1;
   }
 
@@ -121,7 +121,14 @@
   const typePrompt = !editorText(editor);
   if (typePrompt) fillPrompt(editor, job.prompt);
   let composer = composerOf(editor);
-  const chipsBefore = chipCount(composer, job.fileName);
+  // Sites such as Claude keep a draft, with its files, across page loads. When
+  // this transcript is already in the draft, attaching it again would only add
+  // a copy.
+  if (chipCount(composer, job.fileName) > 0) {
+    chrome.runtime.sendMessage({ type: "yttx:done" });
+    return;
+  }
+  const chipsBefore = 0;
   attachFile(file, editor, composer);
 
   // Check a few times that the site kept both. When it replaced or emptied the
@@ -134,7 +141,7 @@
     if (current && current !== editor) {
       editor = current;
       composer = composerOf(editor);
-      if (!attached) attachFile(file, editor, composer);
+      if (!attached && chipCount(composer, job.fileName) === 0) attachFile(file, editor, composer);
     }
     if (typePrompt && current && !editorText(current)) fillPrompt(current, job.prompt);
     if (attached && (!typePrompt || editorText(findEditor() ?? editor))) break;
